@@ -2155,8 +2155,8 @@ function inkOn(h){h=String(h||"").replace("#","");if(h.length!==6)return "#17121
 function swGame(id){G.gs=G.gs||{};if(G.game&&G.teams.length)G.gs[G.game]=G.teams.map(function(t){return t.s||0;});G.game=id;var a=G.gs[id]||[];G.teams.forEach(function(t,i){t.s=a[i]||0;});}
 function sortedW(){return G.teams.map(function(t,i){return {n:tname(i),s:t.w||0,i:i,g:t.s||0};}).sort(function(a,b){return b.s-a.s;});}
 function roundTop(){var top=0;G.teams.forEach(function(t){if((t.s||0)>top)top=t.s;});return top;}
-function roundAward(){var n=G.teams.length,sc=G.teams.map(function(t){return t.s||0;}),top=Math.max.apply(null,sc),low=Math.min.apply(null,sc);
- return sc.map(function(s){if(top<=0)return 0;if(n<=2)return s===top?1:0;var r=1+sc.filter(function(o){return o>s;}).length;if(s===low&&low<top)return 0;return [3,2,1][r-1]||0;});}
+function roundAward(){var sc=G.teams.map(function(t){return t.s||0;}),top=Math.max.apply(null,sc);
+ return sc.map(function(s){if(top<=0)return 0;return sc.filter(function(o){return o<s;}).length;});}
 function endRound(){var g=G.game,top=roundTop();if(top<=0)return false;var aw=roundAward();
  G.teams.forEach(function(t,i){t.w=(t.w||0)+aw[i];});
  G.rounds=G.rounds||[];G.rounds.push({g:g,aw:aw,win:aw.map(function(v,i){return v===Math.max.apply(null,aw)?i:-1;}).filter(function(i){return i>=0;}),sc:G.teams.map(function(t){return t.s||0;}),at:Date.now()});
@@ -2167,7 +2167,7 @@ function roundBox(inPanel){if(!G.teams.length)return "";var top=roundTop(),gn=gn
  h+='</div>';
  if(inPanel){
   if(L.rendAsk){var aw=roundAward(),lst=G.teams.map(function(t,i){return {i:i,s:t.s||0,a:aw[i]};}).sort(function(x,y){return y.s-x.s;}).map(function(x){return '<div>'+esc(tname(x.i))+': '+ar(x.s)+' نقطة ← <b>'+ar(x.a)+' '+(x.a===1?'نقطة':'نقاط')+' جولة</b></div>';}).join('');h+='<div class="rask">'+(top>0?'تنتهي جولة «'+esc(gn)+'» وتنضاف نقاط الجولة:'+lst+'<div class="muted" style="font-size:.85rem">ونقاط هذي اللعبة ترجع صفر.</div>':'ما فيه نقاط في هذي الجولة للحين.')+'<div class="top" style="margin:8px 0 0">'+(top>0?'<button class="sm g" data-a="rendgo">✅ تأكيد</button>':'')+'<button class="sm" data-a="rendno">إلغاء</button></div></div>';}
-  else h+='<button class="sm g" style="margin-top:8px" data-a="rend">🏁 ختام جولة «'+esc(gn)+'»'+(G.teams.length>2?' (٣ ـ ٢ ـ ١)':' (نقطة للفائز)')+'</button>';}
+  else h+='<button class="sm g" style="margin-top:8px" data-a="rend">🏁 ختام جولة «'+esc(gn)+'»'+(G.teams.length>2?' (الأول '+ar(G.teams.length-1)+' … الأخير ٠)':' (نقطة للفائز)')+'</button>';}
  return h+'</div>';}
 
 /* ===== كمّل اللعبة بدل ما تضيع ===== */
