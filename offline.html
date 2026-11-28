@@ -43,10 +43,10 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 .tag{display:inline-block;background:rgba(255,255,255,.55);color:#17121b;border-radius:20px;padding:1px 9px;font-size:.72rem;margin:3px 2px 0;font-weight:800}
 .stats{display:flex;gap:10px;margin:14px 0}
 .stats div{flex:1;text-align:center;background:var(--card);border:3px solid var(--line);border-radius:16px;padding:10px 4px;box-shadow:3px 3px 0 var(--line)}
-.stats b{display:block;font-size:1.5rem;color:var(--c1)}
+.stats b{display:block;font-size:1.5rem;color:var(--ct,var(--c1))}
 .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
 .step{display:flex;align-items:center;gap:10px;margin:8px 0}
-.step b{min-width:34px;text-align:center;font-size:1.5rem;color:var(--c1)}
+.step b{min-width:34px;text-align:center;font-size:1.5rem;color:var(--ct,var(--c1))}
 .trow{display:flex;gap:8px;align-items:center;margin-bottom:8px}
 .dot{width:18px;height:18px;border-radius:50%;flex:none;border:2px solid var(--line)}
 .trow input{flex:1}
@@ -60,7 +60,7 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 .sheet{background:var(--paper);border-radius:24px 24px 0 0;width:100%;max-width:580px;max-height:90vh;overflow:auto;padding:16px 14px calc(16px + env(safe-area-inset-bottom,0px));border:3px solid var(--line);border-bottom:0}
 .sc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--card);border-radius:16px;padding:10px;margin-bottom:9px;border:3px solid var(--line);border-inline-start:12px solid var(--c)}
 .sc .n{flex:1;min-width:110px;font-weight:800}
-.sc .v{font-size:1.6rem;font-weight:900;color:var(--c1);min-width:44px;text-align:center}
+.sc .v{font-size:1.6rem;font-weight:900;color:var(--ct,var(--c1));min-width:44px;text-align:center}
 .qb{display:flex;gap:4px;flex-wrap:wrap;width:100%}
 .qb button{flex:1;padding:8px 4px;min-width:44px}
 .cu{display:flex;gap:6px;width:100%}.cu input{flex:1;width:70px}
@@ -71,7 +71,7 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 @keyframes pulse{50%{transform:scale(1.07)}}
 .pill{display:inline-block;font-size:.78rem;font-weight:800;border:2px solid var(--line);border-radius:20px;padding:2px 9px;background:var(--card2)}
 .pill.ok{background:var(--c4);color:#17121b}
-.peek{display:block;color:var(--c1);font-weight:800}
+.peek{display:block;color:var(--ct,var(--c1));font-weight:800}
 .peekbox{margin-top:10px;border:3px dashed var(--c1);border-radius:14px;padding:8px 10px;font-size:.95rem}
 .bzstrip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:3px solid var(--line);border-radius:14px;padding:8px 10px;margin:0 0 12px;background:var(--card);box-shadow:3px 3px 0 var(--line);font-weight:700}
 .bzstrip.live{background:var(--c3);color:#17121b}
@@ -80,7 +80,7 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 .buzz:active{transform:translateY(8px);box-shadow:0 2px 0 var(--line)}
 .buzz.off{background:var(--card2);color:var(--muted);box-shadow:none;font-size:3.5rem;cursor:default}
 .buzz.done{background:var(--c4);color:#17121b;cursor:default}
-.word{font-size:2.3rem;font-weight:900;text-align:center;margin:10px 0 6px;color:var(--c1)}
+.word{font-size:2.3rem;font-weight:900;text-align:center;margin:10px 0 6px;color:var(--ct,var(--c1))}
 .chip{display:inline-block;background:var(--c4);color:#17121b;margin:2px;border:2px solid var(--line);border-radius:20px;padding:2px 12px;font-size:.88rem;font-weight:800}
 .rain{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
 .rain i{position:absolute;top:-40px;font-style:normal;font-size:1.6rem;animation:fall 3.6s linear infinite}
@@ -90,7 +90,7 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 .opt .n{flex:1;font-weight:800}
 .hexsvg{display:block;width:100%;height:auto;margin:6px 0}
 .hexsvg g{cursor:pointer}
-.tl{font-size:1.6rem;font-weight:900;text-align:center;color:var(--c1)}
+.tl{font-size:1.6rem;font-weight:900;text-align:center;color:var(--ct,var(--c1))}
 .fdrow{display:flex;align-items:center;gap:10px;border:3px solid var(--line);border-radius:14px;margin-bottom:8px;min-height:54px;position:relative;overflow:hidden;background:var(--card);box-shadow:3px 3px 0 var(--line)}
 .fdrow .no{width:34px;height:34px;border-radius:50%;background:var(--c4);color:#17121b;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:900;margin-inline-start:10px;flex:none}
 .fdrow .a{flex:1;font-weight:800;font-size:1.1rem}
@@ -101,7 +101,7 @@ input,select{font:inherit;color:var(--text);background:var(--card);border:3px so
 .sjteams{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
 .sjteam{background:var(--card);border:3px solid var(--line);border-top:10px solid var(--c);border-radius:16px;padding:10px;box-shadow:3px 3px 0 var(--line)}
 .sjteam.turn{outline:4px solid var(--c);outline-offset:2px}
-.sjsc{font-size:1.7rem;font-weight:900;color:var(--c1)}
+.sjsc{font-size:1.7rem;font-weight:900;color:var(--ct,var(--c1))}
 .helps{display:flex;flex-direction:column;gap:5px;margin:6px 0 4px}
 .helps .hp{font-size:.82rem;padding:5px 8px;text-align:start}
 .helps .hp.used{text-decoration:line-through;opacity:.45}
@@ -126,7 +126,7 @@ html.tvh{font-size:21px}
 .tvbar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
 .tvbar div{flex:1;min-width:140px;background:var(--card);border:3px solid var(--line);border-top:10px solid var(--c);border-radius:16px;padding:8px 12px;display:flex;align-items:center;gap:8px;box-shadow:3px 3px 0 var(--line)}
 .tvbar span{flex:1;font-weight:800}
-.tvbar b{font-size:1.8rem;color:var(--c1)}
+.tvbar b{font-size:1.8rem;color:var(--ct,var(--c1))}
 .hexsvg.prev{max-width:300px;margin:8px auto}
 .lbtop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
 .lbtop b{font-size:1.2rem}
@@ -218,7 +218,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;border:3px s
 .ca.hd{width:52px;height:52px;display:block;margin:0 auto 4px;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.25))}
 .tv .ca.hd{width:72px;height:72px}
 .sjc{padding-block:5px!important}
-.ihl{font-size:4rem;font-weight:900;line-height:1.1;color:var(--c1)}
+.ihl{font-size:4rem;font-weight:900;line-height:1.1;color:var(--ct,var(--c1))}
 .ihrow{display:flex;gap:8px;align-items:center;margin:6px 0}.ihrow span{width:62px;font-weight:900;flex:none}.ihrow input{flex:1;min-width:0;font-size:1.1rem}
 .ihtab td{padding:3px}.ihc{width:100%;min-width:70px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px!important;font-size:.85rem;box-shadow:none!important}
 .ihc.p10{background:#b8f0d2!important}.ihc.p5{background:#ffe9a8!important}.ihc.p0{background:var(--card)!important;opacity:.75}.ihc b{font-size:1rem}
@@ -226,7 +226,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;border:3px s
 .tbcard b{display:block;font-size:1.8rem;background:#2cc9d0;border-radius:10px;padding:6px;margin-bottom:8px}.tbcard div{display:grid;gap:4px}.tbcard span{font-weight:900;color:#d92e46;font-size:1.15rem}
 .tbcard.big b{font-size:2.4rem}.tbcard.big span{font-size:1.4rem}
 .nmin{width:120px;text-align:center}.wonrow{background:rgba(18,184,134,.15);border-radius:10px}
-.pvtxt{font-size:1.7rem;font-weight:900;line-height:1.8;margin:10px 0}.pvgap{display:inline-block;min-width:110px;border-bottom:4px dashed var(--c1);color:var(--c1)}
+.pvtxt{font-size:1.7rem;font-weight:900;line-height:1.8;margin:10px 0}.pvgap{display:inline-block;min-width:110px;border-bottom:4px dashed var(--c1);color:var(--ct,var(--c1))}
 .star{border:3px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#fff1a6,#f4b23b);color:#17121b;text-align:center;padding:12px;margin:12px 0;box-shadow:4px 4px 0 var(--line);display:flex;flex-direction:column}
 .star b{font-size:1.6rem}.star small{font-weight:700}
 .prgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
@@ -248,7 +248,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;border:3px s
 .kopt .ksh{font-size:1.5rem;flex:none}.kopt .ktx{flex:1}.kopt .kd{background:#fff;color:#17121b;border-radius:10px;padding:0 8px;border:2px solid var(--line)}
 .kopt.no{opacity:.35}.kopt.ok{outline:5px solid #fbc52b;transform:scale(1.03)}.kopt.gone{visibility:hidden}.kopt.sel{outline:5px dashed #fff;outline-offset:-9px}
 button.kopt{width:100%;cursor:pointer}
-.ready{font-size:3.4rem;font-weight:900;color:var(--c1);animation:pop .6s ease infinite alternate}
+.ready{font-size:3.4rem;font-weight:900;color:var(--ct,var(--c1));animation:pop .6s ease infinite alternate}
 @keyframes pop{from{transform:scale(1)}to{transform:scale(1.15)}}
 .up{color:#1d9e6a;font-weight:900}
 .podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:16px 0}
@@ -273,7 +273,7 @@ button.kopt{width:100%;cursor:pointer}
 .evt{text-align:center;font-weight:900;font-size:1.1rem;border:3px solid var(--line);border-radius:14px;background:var(--card2);padding:6px 10px;margin:6px 0;box-shadow:3px 3px 0 var(--line)}
 .titles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .ttl{border:3px solid var(--line);border-radius:14px;padding:10px;text-align:center;background:var(--card2);display:flex;flex-direction:column;gap:2px}
-.ttl span{font-size:2rem}.ttl em{font-style:normal;font-weight:900;font-size:1.15rem;color:var(--c1)}.ttl small{opacity:.8}
+.ttl span{font-size:2rem}.ttl em{font-style:normal;font-weight:900;font-size:1.15rem;color:var(--ct,var(--c1))}.ttl small{opacity:.8}
 .aiq .n{font-size:.95rem}
 .wsc{font-size:1.2rem}
 #wtoast{position:fixed;top:18px;left:50%;transform:translate(-50%,-140%);z-index:99;background:#17121b;color:#fff;border:3px solid #fbc52b;border-radius:16px;padding:12px 20px;font-weight:900;font-size:1.25rem;transition:transform .35s ease;box-shadow:0 8px 30px rgba(0,0,0,.35);pointer-events:none;max-width:92vw;text-align:center}
@@ -293,7 +293,7 @@ html[data-occ="tr"]{--paper:#fff1dd;--card2:#ffe0b5;--c1:#b5562b;--pri:#ffb84d}
 .ayah.sm{font-size:1.25rem;line-height:2.1;display:block}
 .ayah.ans{border-top:3px dashed var(--c4);padding-top:8px;color:var(--c4)}
 .qcard{background:linear-gradient(180deg,var(--card),color-mix(in srgb,var(--card) 88%,#e8d39a))}
-.qask{font-weight:900;font-size:1.15rem;margin:6px 0;color:var(--c1)}
+.qask{font-weight:900;font-size:1.15rem;margin:6px 0;color:var(--ct,var(--c1))}
 .jgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px}.jgrid button{padding:8px 0!important}
 .chip.big{font-size:1.05rem;padding:6px 12px}
 .spin{width:38px;height:38px;border:5px solid var(--card2);border-top-color:var(--c1);border-radius:50%;margin:10px auto;animation:spin 1s linear infinite}
@@ -301,7 +301,7 @@ html[data-occ="tr"]{--paper:#fff1dd;--card2:#ffe0b5;--c1:#b5562b;--pri:#ffb84d}
 .tv .ayah{font-size:3rem}.tv .ayah.sm{font-size:1.6rem}
 /* ===== الانتشار والتجربة ===== */
 .land .hero{margin-bottom:10px}
-.lstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.lstats div{border:3px solid var(--line);border-radius:14px;background:var(--card);text-align:center;padding:8px 4px;box-shadow:3px 3px 0 var(--line)}.lstats b{display:block;font-size:1.5rem;color:var(--c1)}.lstats span{font-size:.8rem}
+.lstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.lstats div{border:3px solid var(--line);border-radius:14px;background:var(--card);text-align:center;padding:8px 4px;box-shadow:3px 3px 0 var(--line)}.lstats b{display:block;font-size:1.5rem;color:var(--ct,var(--c1))}.lstats span{font-size:.8rem}
 .show{overflow:hidden;margin:12px -14px;padding:6px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .show .track{display:flex;gap:12px;width:max-content;animation:marq 40s linear infinite}
 .shc{width:170px;flex:none;border:3px solid var(--line);border-radius:16px;background:var(--card);box-shadow:3px 3px 0 var(--line);padding:6px;text-align:center}.shc .art{display:block;border-radius:10px;overflow:hidden;border:2px solid var(--line)}.shc .art svg{display:block;width:100%;height:auto}.shc b{font-size:.9rem}
@@ -384,6 +384,12 @@ html[data-occ]:not([data-occ="def"])[data-theme="dark"]{--paper:#121c28;--card2:
 .rchip b{font-size:1.15rem}
 .rask{margin-top:8px;padding:10px;border-radius:12px;background:color-mix(in srgb,var(--c2) 18%,var(--card))}
 .kosjbar{border:2px solid var(--c2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--tcm:62%}}:root[data-theme="dark"]{--tcm:62%}
+.kos.w,.kos.w:disabled{opacity:1!important;font-weight:900}.kos.w::after{content:" ✓";margin-inline-start:auto}
+.tv .hexsvg{max-height:calc(100vh - 150px);width:auto;max-width:100%;margin:6px auto}@media (orientation:landscape) and (min-width:700px){.hexsvg{max-height:calc(100vh - 170px);width:auto;max-width:100%;margin:6px auto}}
+.tv .sjteams{display:none}
+.tv .tvx{position:fixed;top:auto;bottom:10px;inset-inline-end:10px;inset-inline-start:auto;opacity:.6;z-index:50}
+@media (orientation:landscape){.tv .sjboard{gap:8px}.tv .sjhead{padding:4px;font-size:clamp(.9rem,2.2vh,1.3rem)}.tv .sjhead .ca,.tv .sjhead .ic{width:clamp(28px,6vh,60px)!important;height:clamp(28px,6vh,60px)!important}.tv .sjcells{gap:4px;padding:5px}.tv .sjcell{padding:clamp(2px,.8vh,10px) 2px;font-size:clamp(.9rem,2.6vh,1.6rem)}}
 </style>
 </head>
 <body>
@@ -805,7 +811,7 @@ var BANK=[
 ["ث","ما أطول نهر في آسيا؟","نهر اليانغتسي"]
 ];
 BANK.forEach(function(r,i){while(r.length<5)r.push(undefined);r[5]=_LV["b"+i]||400;});
-var _DROP=[0, 1, 2, 3, 4, 5, 16, 20, 23, 24, 25, 27, 28, 29, 30, 32, 33, 38, 39, 47, 61, 62, 63, 64, 75, 80, 81, 82, 83, 84, 87, 89, 95, 100, 103, 104, 108, 109, 111, 113, 119, 122, 125, 128, 132, 134, 143, 144, 150, 151, 152, 153, 154, 159, 166, 173, 175, 176, 179, 187, 198, 211, 220, 226, 238, 239, 240, 241, 242, 244, 249, 252, 255, 256, 258, 260, 261, 262, 263, 264, 278, 281, 283, 288, 289, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 330, 331, 332, 333, 334, 335, 348, 349, 350, 351, 352, 353, 354, 356, 357, 358, 359, 360, 361, 362, 381, 382, 383, 396, 397, 398, 399];BANK=PDFQ.concat(BANK.filter(function(_,i){return _DROP.indexOf(i)<0;}));
+var _DROP=[0, 1, 2, 3, 4, 5, 16, 20, 23, 24, 25, 27, 28, 29, 30, 32, 33, 38, 39, 47, 61, 62, 63, 64, 75, 80, 81, 82, 83, 84, 87, 89, 95, 100, 103, 104, 108, 109, 111, 113, 119, 122, 125, 128, 132, 134, 143, 144, 150, 151, 152, 153, 154, 159, 166, 173, 175, 176, 179, 187, 198, 211, 220, 226, 238, 239, 240, 241, 242, 244, 249, 252, 255, 256, 258, 260, 261, 262, 263, 264, 278, 281, 283, 288, 289, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 330, 331, 332, 333, 334, 335, 348, 349, 350, 351, 352, 353, 354, 356, 357, 358, 359, 360, 361, 362, 381, 382, 383, 396, 397, 398, 399, 96, 73, 127, 92, 223];BANK=PDFQ.concat(BANK.filter(function(_,i){return _DROP.indexOf(i)<0;}));
 var EXTRA=[
 ["د","ما السورة التي لا تبدأ بالبسملة؟","التوبة","",200],
 ["د","ما السورة التي ذُكرت فيها البسملة مرتين؟","النمل","",400],
@@ -1217,12 +1223,9 @@ var FEUD=[
 /* ===== باقات ومحتوى الألعاب الجديدة ===== */
 CATN["ر"]="رمضان";CATN["ز"]="أسئلة الصغار";CATN["ش"]="البر والكشتة";
 var PACKQ=[
-["ر","في أي شهر هجري نزل القرآن الكريم؟","رمضان",null,200],
-["ر","ما اسم الليلة التي هي خير من ألف شهر؟","ليلة القدر",null,200],
 ["ر","ما اسم باب الجنة الذي يدخل منه الصائمون؟","الريّان",null,400],
 ["ر","ما اسم الوجبة التي يأكلها الصائم قبل الفجر؟","السحور",null,200],
 ["ر","في أي سنة هجرية فُرض صيام رمضان؟","السنة الثانية","-",600],
-["ر","ما اسم الزكاة الواجبة في آخر رمضان قبل صلاة العيد؟","زكاة الفطر",null,200],
 ["ر","أي غزوة كبرى وقعت في رمضان سنة ٢هـ؟","بدر",null,400],
 ["ر","في أي سنة هجرية كان فتح مكة في رمضان؟","٨هـ","-",600],
 ["ر","ما السورة التي سُمّيت باسم الليلة المباركة في رمضان؟","القدر",null,200],
@@ -1235,17 +1238,13 @@ var PACKQ=[
 ["ر","ماذا يقول الصائم إذا شتمه أحد كما في الحديث؟","إني صائم","-",400],
 ["ر","أي معركة وقعت في رمضان سنة ٦٥٨هـ وانتصر فيها المسلمون على المغول؟","عين جالوت",null,600],
 ["ر","كم مقدار زكاة الفطر عن الشخص الواحد؟","صاع",null,400],
-["ر","ما اسم الشهر الهجري الذي يسبق رمضان؟","شعبان",null,200],
 ["ر","ما اسم الشهر الهجري الذي يلي رمضان؟","شوال",null,200],
 ["ر","«من صام رمضان إيماناً واحتساباً...» أكمل الحديث","غُفر له ما تقدم من ذنبه","-",600],
 ["ز","كم عدد أيام الأسبوع؟","٧","-",200],
-["ز","ما الحيوان الذي يُسمّى سفينة الصحراء؟","الجمل",null,200],
 ["ز","ما لون السماء في النهار الصافي؟","الأزرق",null,200],
-["ز","ما أكبر كوكب في المجموعة الشمسية؟","المشتري",null,400],
 ["ز","كم عدد الصلوات المفروضة في اليوم؟","٥","-",200],
 ["ز","ما السورة التي نقرؤها في كل ركعة من الصلاة؟","الفاتحة",null,200],
 ["ز","كم عدد الشهور في السنة؟","١٢","-",200],
-["ز","ما الكوكب الذي نعيش عليه؟","الأرض",null,200],
 ["ز","ماذا تصنع النحلة؟","العسل",null,200],
 ["ز","ما الفصل الذي يأتي بعد الشتاء؟","الربيع",null,200],
 ["ز","كم عدد أصابع اليدين معاً؟","١٠","-",200],
@@ -1253,7 +1252,6 @@ var PACKQ=[
 ["ز","ما الشكل الذي له ثلاثة أضلاع؟","المثلث",null,200],
 ["ز","كم عدد أضلاع المربع؟","٤","-",400],
 ["ز","كم دقيقة في الساعة؟","٦٠","-",200],
-["ز","ما الطائر الذي يقلّد كلام الإنسان؟","الببغاء",null,200],
 ["ز","ما لون الموز عندما ينضج؟","الأصفر",null,200],
 ["ز","ما الحيوان الأطول رقبة؟","الزرافة",null,200],
 ["ز","ما أكبر حيوان في العالم؟","الحوت الأزرق",null,400],
@@ -1274,7 +1272,6 @@ var PACKQ=[
 ["ش","ما اسم ثعلب الصحراء الصغير صاحب الأذنين الكبيرتين؟","الفنك",null,400],
 ["ش","ما اسم موسم المطر الذي يبدأ في الخريف عند أهل نجد؟","الوسم",null,600],
 ["ش","ما النبات الذي يظهر تحت الرمل بعد المطر ويُبحث عنه في البر؟","الفقع",null,200],
-["ش","ما اسم ولد الناقة الصغير؟","الحُوار",null,400],
 ["ش","ما الطائر الذي يربّيه هواة المقناص؟","الصقر",null,200],
 ["ش","ما الحيوان الذي يُسمّى في الجزيرة العربية «الوضيحي»؟","المها العربي",null,600],
 ["ش","ما اسم حبوب القهوة التي تُحمّص؟","البن",null,200],
@@ -1487,9 +1484,7 @@ var PACKQ2=[["ي", "كم سنة مكث النبي ﷺ في المدينة لم �
 ["خ", "إلى متى استمر النبي ﷺ يعتكف العشر الأواخر؟", "حتى توفاه الله", null, 400],
 ["خ", "ما جزاء من قام ليلة القدر إيماناً واحتساباً؟", "غُفر له ما تقدم من ذنبه", null, 200],
 ["خ", "ليلة القدر خير من كم شهر؟", "ألف شهر", null, 200],
-["خ", "كم عدد آيات سورة القدر؟", "٥ آيات", null, 200],
 ["خ", "ما ترتيب سورة القدر في المصحف؟", "٩٧", null, 600],
-["خ", "ما الشهر الذي أُنزل فيه القرآن؟", "رمضان", null, 200],
 ["خ", "متى أمر النبي ﷺ أن تُؤدّى زكاة الفطر؟", "قبل خروج الناس إلى صلاة العيد", null, 400],
 ["خ", "ما حكم زكاة الفطر إذا أُدّيت بعد صلاة العيد؟", "صدقة من الصدقات", null, 600],
 ["خ", "زكاة الفطر طُهرة للصائم من ماذا؟", "من اللغو والرفث", null, 600],
@@ -1504,36 +1499,21 @@ var PACKQ2=[["ي", "كم سنة مكث النبي ﷺ في المدينة لم �
 ["خ", "ماذا قال النبي ﷺ في السحور؟", "تسحّروا فإن في السحور بركة", null, 200],
 ["خ", "على ماذا كان النبي ﷺ يفطر إن لم يجد رطبات؟", "على تمرات", null, 400],
 ["خ", "على ماذا كان النبي ﷺ يفطر إن لم يجد رطبات ولا تمرات؟", "حسا حسوات من ماء", null, 600],
-["خ", "ما الصلاة التي تُصلى ليالي رمضان بعد العشاء؟", "التراويح (قيام رمضان)", null, 200],
-["خ", "كم ركعة صلاة عيد الفطر؟", "ركعتان", null, 200],
 ["خ", "في أي شهر كان فتح مكة؟", "رمضان", null, 400],
 ["خ", "في أي شهر كانت غزوة بدر؟", "رمضان", null, 400],
 ["خ", "كم مرة يقول الصائم إني صائم إذا شاتمه أحد؟", "مرتين", null, 600],
 ["خ", "ماذا يحدث لباب الريان إذا دخل آخر الصائمين؟", "يُغلق", null, 400],
 ["خ", "أكمل الحديث القدسي: الصيام لي و...", "أنا أجزي به", null, 400],
 ["خ", "ما الذي يتركه الصائم من أجل الله كما في الحديث القدسي؟", "طعامه وشرابه وشهوته", null, 400],
-["ذ", "ما اسم والد النبي ﷺ؟", "عبد الله", null, 200],
-["ذ", "في أي مدينة وُلد النبي ﷺ؟", "مكة المكرمة", null, 200],
 ["ذ", "من حاضنة النبي ﷺ ومولاته؟", "أم أيمن", null, 600],
-["ذ", "من عمّ النبي ﷺ الذي كان يحميه ويدافع عنه؟", "أبو طالب", null, 200],
 ["ذ", "ما اسم الغار الذي كان النبي ﷺ يتعبّد فيه قبل البعثة؟", "غار حراء", null, 200],
 ["ذ", "ما أول ما نزل من القرآن؟", "اقرأ", null, 200],
-["ذ", "من أول من أسلم من الصبيان؟", "علي بن أبي طالب", null, 200],
 ["ذ", "من أول من أسلم من النساء؟", "خديجة رضي الله عنها", null, 200],
-["ذ", "من صاحب النبي ﷺ في رحلة الهجرة؟", "أبو بكر الصديق", null, 200],
 ["ذ", "من الفارس الذي لحق بالنبي ﷺ وأبي بكر في الهجرة؟", "سراقة بن مالك", null, 400],
-["ذ", "ما الاسم القديم للمدينة المنورة؟", "يثرب", null, 200],
-["ذ", "ما اسم ناقة النبي ﷺ؟", "القصواء", null, 400],
 ["ذ", "من مؤذن رسول الله ﷺ؟", "بلال بن رباح", null, 200],
-["ذ", "من خادم رسول الله ﷺ؟", "أنس بن مالك", null, 200],
 ["ذ", "من أصغر أبناء النبي ﷺ؟", "إبراهيم", null, 400],
-["ذ", "في أي شهر كانت غزوة بدر؟", "رمضان", null, 200],
-["ذ", "من أسد الله وأسد رسوله؟", "حمزة بن عبد المطلب", null, 200],
 ["ذ", "ما أول غزوة كبرى انتصر فيها المسلمون؟", "غزوة بدر", null, 200],
 ["ذ", "في أي غزوة حفر المسلمون الخندق؟", "غزوة الأحزاب (الخندق)", null, 200],
-["ذ", "في أي شهر كان فتح مكة؟", "رمضان", null, 400],
-["ذ", "كم كان عمر النبي ﷺ حين توفي؟", "٦٣ سنة", null, 400],
-["ذ", "من الصحابي الملقّب بذي الجناحين؟", "جعفر بن أبي طالب", null, 600],
 ["ذ", "ما السورة التي نزلت في أبي لهب؟", "سورة المسد", null, 400],
 ["ذ", "كم سنة كانت الدعوة في مكة قبل الهجرة؟", "١٣ سنة", null, 400],
 ["ذ", "كم شخصاً كان المسلمون يوم بدر تقريباً؟", "ثلاثمئة وبضعة عشر", null, 600],
@@ -1542,7 +1522,55 @@ var PACKQ2=[["ي", "كم سنة مكث النبي ﷺ في المدينة لم �
 ["ذ", "من الصحابي الملقّب بالفاروق؟", "عمر بن الخطاب", null, 200],
 ["ذ", "من أقرأ الصحابة لكتاب الله كما في الحديث؟", "أبيّ بن كعب", null, 600],
 ["ذ", "من أعلم الصحابة بالحلال والحرام كما في الحديث؟", "معاذ بن جبل", null, 600],
-["ذ", "من أفرض الصحابة (أعلمهم بالمواريث) كما في الحديث؟", "زيد بن ثابت", null, 600]];
+["ذ", "من أفرض الصحابة (أعلمهم بالمواريث) كما في الحديث؟", "زيد بن ثابت", null, 600],
+["خ", "متى كان النبي ﷺ يدخل معتكفه إذا أراد أن يعتكف؟", "بعد صلاة الفجر", null, 600],
+["خ", "ماذا كانت عائشة تفعل برأس النبي ﷺ وهو معتكف؟", "ترجّله (تسرّح شعره)", null, 600],
+["خ", "من أم المؤمنين التي زارت النبي ﷺ في معتكفه ليلاً فقام معها ليقلبها؟", "صفية", null, 600],
+["خ", "ماذا رُئي على جبهة النبي ﷺ صبيحة إحدى وعشرين في حديث أبي سعيد؟", "أثر الماء والطين", null, 600],
+["خ", "من الصحابي الذي روى أن النبي ﷺ سجد في ماء وطين صبيحة ليلة القدر؟", "أبو سعيد الخدري", null, 600],
+["خ", "على من فُرضت زكاة الفطر؟", "على كل مسلم صغير وكبير، ذكر وأنثى، حر وعبد", null, 400],
+["خ", "لماذا ترك النبي ﷺ الخروج لصلاة الليل جماعة في رمضان؟", "خشي أن تُفرض عليهم", null, 400],
+["خ", "من الخليفة الذي جمع الناس في قيام رمضان على إمام واحد؟", "عمر بن الخطاب", null, 400],
+["خ", "على أي قارئ جمع عمر الناس في قيام رمضان؟", "أبيّ بن كعب", null, 600],
+["خ", "كان النبي ﷺ أجود ما يكون في رمضان حين يلقاه من؟", "جبريل عليه السلام", null, 200],
+["خ", "ماذا كان جبريل يدارس النبي ﷺ في رمضان؟", "القرآن", null, 200],
+["خ", "كان النبي ﷺ في رمضان أجود بالخير من ماذا؟", "الريح المرسلة", null, 400],
+["خ", "من صام رمضان ثم أتبعه ستاً من شوال كان كصيام ماذا؟", "الدهر", null, 400],
+["خ", "ما اليومان اللذان نهى النبي ﷺ عن صيامهما؟", "يوم الفطر ويوم النحر", null, 400],
+["خ", "من قام مع الإمام حتى ينصرف كُتب له قيام ماذا؟", "قيام ليلة", null, 400],
+["خ", "من لم يدع قول الزور والعمل به فليس لله حاجة في أن يدع ماذا؟", "طعامه وشرابه", null, 400],
+["ذ", "على أي دابة كان النبي ﷺ يوم حنين؟", "بغلته البيضاء", null, 400],
+["ذ", "كم صلاة فُرضت أول الأمر ليلة المعراج؟", "خمسون صلاة", null, 400],
+["ذ", "من النبي الذي أشار على نبينا ﷺ أن يسأل ربه التخفيف ليلة المعراج؟", "موسى عليه السلام", null, 400],
+["ذ", "من أحب الرجال إلى النبي ﷺ؟", "أبو بكر", null, 400],
+["ذ", "من حواري رسول الله ﷺ؟", "الزبير بن العوام", null, 400],
+["ذ", "لمن قال النبي ﷺ: ارمِ فداك أبي وأمي؟", "سعد بن أبي وقاص", null, 600],
+["ذ", "ما الطعامان اللذان كان النبي ﷺ يحبهما؟", "الحلواء والعسل", null, 400],
+["ذ", "من سيدة نساء أهل الجنة؟", "فاطمة بنت النبي ﷺ", null, 200],
+["ذ", "من سيدا شباب أهل الجنة؟", "الحسن والحسين", null, 200],
+["ذ", "من الصحابي الذي إذا سلك فجاً سلك الشيطان فجاً غيره؟", "عمر بن الخطاب", null, 400],
+["ذ", "من الصحابي الذي تستحي منه الملائكة؟", "عثمان بن عفان", null, 400],
+["ذ", "ماذا كان النبي ﷺ يرعى لأهل مكة؟", "الغنم", null, 200],
+["ذ", "من صاحب سرّ النبي ﷺ الذي لا يعلمه غيره؟", "حذيفة بن اليمان", null, 600],
+["ذ", "من الصحابي الذي أمره أبو بكر بجمع القرآن؟", "زيد بن ثابت", null, 400],
+["ذ", "من الصحابي الذي أمره النبي ﷺ يوم حنين أن ينادي أصحاب السَّمُرة؟", "العباس بن عبد المطلب", null, 600],
+["ذ", "من قال له النبي ﷺ: أنت مني وأنا منك؟", "علي بن أبي طالب", null, 600],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء السادسة ليلة المعراج؟", "موسى عليه السلام", null, 600],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء السابعة مسنداً ظهره إلى البيت المعمور؟", "إبراهيم عليه السلام", null, 400],
+["ذ", "من النبيان اللذان رآهما النبي ﷺ في السماء الثانية؟", "يحيى وعيسى عليهما السلام", null, 600],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء الأولى؟", "آدم عليه السلام", null, 400],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء الثالثة ليلة المعراج؟", "يوسف عليه السلام", null, 600],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء الرابعة ليلة المعراج؟", "إدريس عليه السلام", null, 600],
+["ذ", "من النبي الذي رآه النبي ﷺ في السماء الخامسة ليلة المعراج؟", "هارون عليه السلام", null, 600],
+["ذ", "ليلة المعراج أُتي النبي ﷺ بثلاثة آنية، فأيها اختار؟", "اللبن", null, 400],
+["ذ", "كم ملكاً يدخل البيت المعمور كل يوم؟", "سبعون ألف ملك", null, 600],
+["ذ", "من الصحابي الذي كان آخذاً بلجام بغلة النبي ﷺ يوم حنين؟", "أبو سفيان بن الحارث", null, 600],
+["ذ", "ما اسم الشجرة التي رآها النبي ﷺ ليلة المعراج وورقها مثل آذان الفيلة؟", "سدرة المنتهى", null, 400],
+["ذ", "أكمل قول النبي ﷺ يوم حنين: أنا النبي لا كذب...", "أنا ابن عبد المطلب", null, 400],
+["ذ", "لمن قال النبي ﷺ: أشبهتَ خَلقي وخُلقي؟", "جعفر بن أبي طالب", null, 600],
+["ذ", "لمن قال النبي ﷺ: أنت أخونا ومولانا؟", "زيد بن حارثة", null, 600],
+["ذ", "من الصحابي الذي أجاره الله من الشيطان على لسان نبيه ﷺ؟", "عمّار بن ياسر", null, 600],
+["ذ", "ما النهران الظاهران اللذان رآهما النبي ﷺ عند سدرة المنتهى؟", "النيل والفرات", null, 600]];
 BANK=BANK.concat(PACKQ2.map(function(r){return [r[0],r[1],r[2],undefined,undefined,r[4]];}));
 PACKS.push(["الحج","mosque",["ي","ف","م","ق","ص","ن"]],["العشر الأواخر","moon",["خ","ر","ق","ف","م","ن"]],["السيرة للصغار","star",["ذ","ز","م","ن","ص","ح"]]);
 
@@ -1597,7 +1625,7 @@ var PROV=[
 ["تجري الرياح بما","لا تشتهي السفن"],["على نفسها جنت","براقش"],["ما كل ما يتمنى المرء","يدركه"]
 ];
 
-var _WD=[["س", "ما اسم والدة النبي ﷺ؟", "آمنة بنت وهب", null, null, 400], ["د", "من هو النبي الذي ألقاه قومه في النار؟", "إبراهيم عليه السلام", null, null, 400], ["د", "من النبي الذي ابتلاه الله بالمرض فصبر وشكر؟", "أيوب عليه السلام", null, null, 400], ["د", "من الملك الموكل بالنفخ في الصور؟", "إسرافيل", null, null, 400], ["ج", "ما أكبر قارة في العالم؟", "آسيا", null, null, 400], ["ج", "ما عاصمة باكستان؟", "إسلام آباد", null, null, 400], ["ث", "ما اسم أصغر قارة؟", "أستراليا", null, null, 400], ["س", "من أول من أسلم من الرجال؟", "أبو بكر الصديق", null, null, 400], ["س", "ما كنية النبي ﷺ؟", "أبو القاسم", null, null, 400], ["س", "من أكثر الصحابة رواية للحديث؟", "أبو هريرة", null, null, 400], ["س", "من قاتل عمر بن الخطاب؟", "أبو لؤلؤة المجوسي", null, null, 400], ["س", "من رأس الكفر الذي قُتل في بدر؟", "أبو جهل", null, null, 400], ["س", "من جمع القرآن في مصحف في عهده؟", "أبو بكر الصديق", null, null, 400], ["س", "كم كان عمر النبي ﷺ حين نزل عليه الوحي؟", "أربعون سنة", null, null, 400], ["س", "ما لقب معاذ بن جبل؟", "أعلمهم بالحلال والحرام", null, null, 400], ["د", "ما أطول آية في القرآن؟", "آية الدين", null, null, 400], ["د", "ما الإحسان؟", "أن تعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك", null, null, 400], ["د", "في أي سورة قصة أصحاب الأخدود؟", "البروج", null, null, 400], ["س", "ما اسم الدابة التي ركبها النبي ﷺ في الإسراء والمعراج؟", "البراق", null, null, 400], ["ج", "ما أصغر دولة عربية مساحة؟", "البحرين", null, null, 400], ["د", "كم عدد أجزاء القرآن؟", "ثلاثون", null, null, 400], ["س", "في أي سنة كان فتح مكة؟", "الثامنة للهجرة", null, null, 400], ["س", "كم استمرت الخلافة الراشدة؟", "ثلاثين عاماً", null, null, 400], ["س", "كم كان عمر النبي ﷺ حين توفي؟", "ثلاث وستون سنة", null, null, 400], ["س", "من كفل النبي ﷺ بعد وفاة أمه؟", "جده عبد المطلب", null, null, 400], ["س", "من مرضعة النبي ﷺ؟", "حليمة السعدية", null, null, 400], ["س", "ما لقب الزبير بن العوام؟", "حواري الرسول", null, null, 400], ["س", "من شاعر الرسول ﷺ؟", "حسان بن ثابت", null, null, 400], ["س", "من صاحب سر الرسول ﷺ؟", "حذيفة بن اليمان", null, null, 400], ["س", "ما لقب عبد الله بن عباس؟", "حبر الأمة", null, null, 400], ["د", "ما السورة التي فيها سجدتان؟", "الحج", null, null, 400], ["ح", "ما أكبر الثدييات على وجه الأرض؟", "الحوت الأزرق", null, null, 400], ["س", "من قائد معركة اليمامة؟", "خالد بن الوليد", null, null, 400], ["د", "كم عدد أركان الإسلام؟", "خمسة", null, null, 400], ["ح", "ما صوت الثور؟", "خوار", null, null, 400], ["ح", "ما الحيوان الذي يقال إنه يرى الملائكة؟", "الديك", null, null, 400], ["ج", "ما عملة الكويت؟", "الدينار", null, null, 400], ["ج", "ما عملة الإمارات؟", "الدرهم", null, null, 400], ["ح", "ما اسم صغير الفيل؟", "الدغفل", null, null, 400], ["س", "ما لقب عثمان بن عفان؟", "ذو النورين", null, null, 400], ["ج", "ما عاصمة المغرب؟", "الرباط", null, null, 400], ["ج", "ما أكبر دولة في العالم مساحة؟", "روسيا", null, null, 400], ["د", "ما الباب الذي يدخل منه الصائمون؟", "الريان", null, null, 400], ["د", "من النبي الذي كانت مهنته النجارة؟", "زكريا عليه السلام", null, null, 400], ["ح", "ما صوت الأسد؟", "زئير", null, null, 400], ["س", "ما لقب فاطمة بنت محمد؟", "الزهراء", null, null, 400], ["ج", "ما عاصمة اليابان؟", "طوكيو", null, null, 400], ["ج", "ما عاصمة ليبيا؟", "طرابلس", null, null, 400], ["س", "من أحب الناس إلى النبي ﷺ من النساء؟", "عائشة", null, null, 400], ["س", "من أول من أسلم من الصبيان؟", "علي بن أبي طالب", null, null, 400], ["س", "من الخليفة الذي جمع الناس على مصحف واحد؟", "عثمان بن عفان", null, null, 400], ["س", "من القائل أنا الذي سمتني أمي حيدرة؟", "علي بن أبي طالب", null, null, 400], ["س", "ما اسم أبي جهل الحقيقي؟", "عمرو بن هشام", null, null, 400], ["د", "من النبي الذي رفعه الله إليه ولا يزال حياً؟", "عيسى عليه السلام", null, null, 400], ["س", "ما لقب عمر بن الخطاب؟", "الفاروق", null, null, 400], ["ج", "ما عاصمة النمسا؟", "فيينا", null, null, 400], ["ث", "ما أصغر دولة في العالم؟", "الفاتيكان", null, null, 400], ["س", "ما معجزة النبي ﷺ الخالدة؟", "القرآن الكريم", null, null, 400], ["د", "ما أجر الصلاة على الجنازة؟", "قيراط", null, null, 400], ["ح", "ما بيت الدجاج؟", "قن", null, null, 400], ["س", "من أول سفير في الإسلام؟", "مصعب بن عمير", null, null, 400], ["ع", "ما الكوكب الأحمر؟", "المريخ", null, null, 400], ["ح", "ما صوت الحمامة؟", "هديل", null, null, 400], ["س", "من قاتل حمزة بن عبد المطلب؟", "وحشي", null, null, 400], ["س", "ما لقب خالد بن الوليد؟", "سيف الله المسلول", null, null, 400], ["س", "ما لقب أبي بن كعب؟", "سيد القراء", null, null, 400], ["س", "من أول شهيدة في الإسلام؟", "سمية بنت خياط", null, null, 400], ["س", "كم استمرت خلافة أبي بكر؟", "سنتين وثلاثة أشهر", null, null, 400], ["س", "في أي سنة كان صلح الحديبية؟", "السادسة للهجرة", null, null, 400], ["د", "كم عدد أركان الإيمان؟", "ستة", null, null, 400], ["ث", "كم عدد قارات العالم؟", "سبع", null, null, 400], ["ح", "ما اسم صغير الأسد؟", "الشبل", null, null, 400], ["د", "ما حكم الحلف بغير الله؟", "شرك أصغر", null, null, 400], ["س", "ما اسم عبد المطلب جد النبي ﷺ؟", "شيبة الحمد", null, null, 400], ["س", "بماذا كان يلقب النبي ﷺ في مكة؟", "الصادق الأمين", null, null, 400], ["س", "ما لقب أبي بكر؟", "الصديق", null, null, 400], ["د", "ما أول ما يحاسب عنه العبد يوم القيامة؟", "الصلاة", null, null, 400], ["د", "ما أصح كتاب بعد القرآن؟", "صحيح البخاري", null, null, 400], ["ح", "ما صوت الحصان؟", "صهيل", null, null, 400], ["ح", "ما صوت الديك؟", "صياح", null, null, 400], ["ج", "ما عاصمة الهند؟", "نيودلهي", null, null, 400], ["ح", "ما صوت الحمار؟", "نهيق", null, null, 400], ["ح", "ما صوت الغراب؟", "نعيق", null, null, 400], ["ح", "ما الحشرة التي سمع سليمان عليه السلام كلامها فتبسّم ضاحكاً؟", "النملة", null, null, 400], ["ع", "ما أبعد كوكب عن الشمس؟", "نبتون", null, null, 400], ["س", "متى وُلد النبي ﷺ؟", "يوم الاثنين في ربيع الأول عام الفيل", "-", null, 400], ["س", "متى توفي النبي ﷺ؟", "يوم الاثنين في ربيع الأول سنة ١١ هـ", "-", null, 400], ["س", "من ثاني الخلفاء الراشدين؟", "عمر بن الخطاب", null, null, 400], ["س", "من ثالث الخلفاء الراشدين؟", "عثمان بن عفان", null, null, 400], ["س", "من رابع الخلفاء الراشدين؟", "علي بن أبي طالب", null, null, 400], ["س", "من أول من لقب بأمير المؤمنين؟", "عمر بن الخطاب", null, null, 400], ["س", "ما أبعد رحلة في تاريخ البشرية؟", "رحلة الإسراء والمعراج", null, null, 400], ["س", "إلى أين كانت الهجرة الأولى للمسلمين؟", "الحبشة", null, null, 400], ["س", "متى كانت غزوة أحد؟", "السنة الثالثة للهجرة", "-", null, 400], ["س", "متى كانت غزوة الخندق؟", "السنة الخامسة للهجرة", "-", null, 400], ["س", "متى كانت غزوة خيبر؟", "السنة السابعة للهجرة", "-", null, 400], ["س", "متى كانت غزوة حنين؟", "السنة الثامنة للهجرة", "-", null, 400], ["س", "متى كانت غزوة تبوك؟", "السنة التاسعة للهجرة", "-", null, 400], ["س", "كم عدد الأحاديث التي رواها أبو هريرة؟", "خمسة آلاف وثلاثمائة وأربعة وسبعون حديثاً", null, null, 400], ["س", "كم عدد الأحاديث التي روتها عائشة؟", "ألفان ومئتان وعشرة أحاديث", null, null, 400], ["س", "كم استمرت خلافة عمر بن الخطاب؟", "عشر سنوات وستة أشهر", null, null, 400], ["س", "كم استمرت خلافة علي بن أبي طالب؟", "أربع سنوات وتسعة أشهر", null, null, 400], ["س", "كم استمرت خلافة الحسن بن علي؟", "ستة أشهر", null, null, 400], ["س", "كم عدد إخوة نبي الله يوسف؟", "أحد عشر أخاً", null, null, 400], ["د", "من هم أولو العزم من الرسل؟", "محمد وموسى ونوح وإبراهيم وعيسى", "-", null, 400], ["د", "من أكثر الأنبياء ذكراً في القرآن؟", "موسى عليه السلام", null, null, 400], ["د", "أكمل الحديث: البخيل من ذُكرت عنده فلم...", "يصلِّ علي", null, null, 400], ["د", "أكمل الحديث: خيركم من تعلم...", "القرآن وعلمه", null, null, 400], ["د", "أكمل الحديث: العهد الذي بيننا وبينهم...", "الصلاة", null, null, 400], ["د", "على من أنزل الإنجيل؟", "عيسى عليه السلام", null, null, 400], ["د", "على من أنزل القرآن؟", "محمد ﷺ", null, null, 400], ["د", "من الملك الموكل بإنزال الوحي؟", "جبريل عليه السلام", null, null, 400], ["د", "كم عدد سور القرآن الكريم؟", "مئة وأربع عشرة سورة", null, null, 400], ["د", "ما شروط قبول العمل؟", "الإخلاص والمتابعة", null, null, 400], ["د", "كم عدد شروط الصلاة؟", "تسعة", null, null, 400], ["د", "كم عدد أركان الصلاة؟", "أربعة عشر", null, null, 400], ["د", "كم عدد واجبات الصلاة؟", "ثمانية", null, null, 400], ["د", "كم عدد مبطلات الصلاة؟", "سبعة", null, null, 400], ["د", "ما أقسام التوحيد؟", "توحيد الربوبية والألوهية والأسماء والصفات", "-", null, 400], ["د", "ما التوكل على الله؟", "الاعتماد الصادق على الله مع فعل الأسباب", "-", null, 400], ["د", "من القوم الذين أمرهم الله أن يذبحوا بقرة؟", "بنو إسرائيل", null, null, 400], ["د", "كم سورة في جزء عم؟", "سبع وثلاثون", null, null, 400], ["د", "كم عدد أحزاب القرآن؟", "ستون حزباً", null, null, 400], ["د", "ما القيراط؟", "جبل من الحسنات", null, null, 400], ["ت", "متى بدأت الحرب العالمية الأولى؟", "عام ١٩١٤م", "-", null, 400], ["ت", "متى انتهت الحرب العالمية الأولى؟", "عام ١٩١٨م", "-", null, 400], ["ت", "متى بدأت الحرب العالمية الثانية؟", "عام ١٩٣٩م", "-", null, 400], ["ت", "متى انتهت الحرب العالمية الثانية؟", "عام ١٩٤٥م", "-", null, 400], ["ت", "من دول المحور في الحرب العالمية الثانية؟", "ألمانيا وإيطاليا واليابان", null, null, 400], ["ت", "من دول الحلفاء في الحرب العالمية الثانية؟", "بريطانيا والولايات المتحدة والاتحاد السوفيتي", null, null, 400], ["ت", "كم استمرت الدولة الأموية؟", "نحو تسعين عاماً", "-", null, 400], ["ج", "ما عاصمة فلسطين؟", "القدس", null, null, 400], ["ج", "ما عملة عُمان؟", "الريال العماني", null, null, 400], ["ج", "ما عملة مصر؟", "الجنيه المصري", null, null, 400], ["ج", "ما عملة سويسرا؟", "الفرنك السويسري", null, null, 400], ["ج", "ما عملة المغرب؟", "الدرهم المغربي", null, null, 400], ["ج", "ما عملة تركيا؟", "الليرة التركية", null, null, 400], ["ج", "ما عملة السودان؟", "الجنيه السوداني", null, null, 400], ["ح", "ما اسم ذكر الضفدع؟", "العلجوم", null, null, 400], ["ح", "ما اسم صغير الدب؟", "الديسم", null, null, 400], ["ح", "ما اسم صغير الضب؟", "الحسل", null, null, 400], ["ع", "كم عدد المسلمين في العالم تقريباً؟", "ملياران", null, null, 400], ["ث", "لغز: من الذي يرى الصديق والعدو بعين واحدة؟", "الأعور", null, null, 400], ["ث", "ما الوضع الوحيد الذي يرى فيه الأعمى؟", "الحلم", null, null, 400], ["ث", "ما الشيء الذي كلما أخذت منه زاد؟", "الحفرة", null, null, 400], ["س", "من أحب النساء إلى رسول الله ﷺ كما في حديث عمرو بن العاص؟", "عائشة رضي الله عنها", "ع", null, 400], ["س", "ما اسم الرحلة التي أُسري فيها بالنبي ﷺ من مكة إلى بيت المقدس ثم عُرج به إلى السماء؟", "الإسراء والمعراج", null, null, 400], ["س", "في أي سنة هجرية كانت معركة اليمامة على قول الطبري وخليفة بن خياط؟", "١١هـ", "-", null, 400], ["س", "من مدّعي النبوة الذي قُتل في معركة اليمامة؟", "مسيلمة الكذاب", "-", null, 400], ["ت", "كم عاماً استمرت الدولة الأموية في المشرق تقريباً؟", "نحو ٩٠ عاماً (٤١–١٣٢هـ)", "-", null, 400], ["ت", "كم عاماً استمرت الخلافة العباسية في بغداد تقريباً؟", "نحو ٥٢٤ عاماً (١٣٢–٦٥٦هـ)", "-", null, 400], ["ت", "كم عدد ضحايا الحرب العالمية الأولى؟", "نحو ١٧ مليوناً", "-", null, 400], ["ت", "كم عدد ضحايا الحرب العالمية الثانية؟", "أكثر من ٦٠ مليوناً تقريباً", "-", null, 400], ["ت", "ما هو وعد بلفور؟", "تصريح بريطاني يؤيد إقامة وطن قومي لليهود في فلسطين", "-", null, 400], ["ت", "في أي سنة صدر وعد بلفور؟", "١٩١٧م", "-", null, 400], ["د", "كم عدد شروط الصلاة عند الحنابلة؟", "٩ شروط", "-", null, 400], ["د", "كم عدد أركان الصلاة عند الحنابلة؟", "١٤ ركناً", "-", null, 400], ["د", "كم عدد واجبات الصلاة عند الحنابلة؟", "٨ واجبات", "-", null, 400], ["د", "هل الأكل أو الشرب عمداً يبطل الصلاة؟", "نعم، بإجماع أهل العلم", "-", null, 400], ["د", "ما شروط الصلاة التسعة عند الحنابلة؟", "الإسلام، العقل، التمييز، الطهارة من النجاسة، الطهارة من الحدث، دخول الوقت، ستر العورة، استقبال القبلة، النية", "-", null, 400], ["د", "ما أركان الصلاة الأربعة عشر عند الحنابلة؟", "القيام مع القدرة، تكبيرة الإحرام، قراءة الفاتحة، الركوع، الرفع والاعتدال، السجود على الأعضاء السبعة، الرفع من السجود، الجلسة بين السجدتين، الطمأنينة، الترتيب والموالاة، التشهد الأخير، الجلوس له، الصلاة على النبي، التسليمتان", "-", null, 400], ["د", "ما واجبات الصلاة الثمانية عند الحنابلة؟", "التكبيرات عدا تكبيرة الإحرام، سمع الله لمن حمده، ربنا ولك الحمد، سبحان ربي العظيم، سبحان ربي الأعلى، ربي اغفر لي بين السجدتين، التشهد الأول، الجلوس له", "-", null, 400], ["د", "اذكر بعض مبطلات الصلاة", "الكلام العمد، الضحك، الأكل والشرب، انكشاف العورة عمداً، الانحراف عن القبلة، العبث المتوالي، انتقاض الوضوء", "-", null, 400], ["د", "من الملك المشهور عند العلماء بأنه صاحب الصور الذي ينفخ فيه يوم القيامة؟", "إسرافيل عليه السلام", null, null, 400], ["د", "ما الكنية التي كانت قريش تكني بها أبا جهل قبل الإسلام؟", "أبو الحكم", null, null, 400], ["د", "من الصحابي الذي ذهب ينظر ما صنع أبو جهل يوم بدر فوجده قد ضربه ابنا عفراء؟", "عبد الله بن مسعود", null, null, 400], ["د", "كم عدد آيات سورة الفاتحة؟", "٧ آيات", "-", null, 400], ["د", "كم عدد آيات سورة يس؟", "٨٣ آية", "-", null, 400], ["د", "كم عدد مواضع سجود التلاوة في مصحف المدينة النبوية؟", "١٥ موضعاً", "-", null, 400], ["د", "كم عدد آيات القرآن الكريم (بالعدّ الكوفي، رواية حفص)؟", "٦٢٣٦ آية", "-", null, 400], ["ح", "ما اسم صوت الذباب؟", "طنين", "-", null, 400], ["ح", "ما أصغر الثدييات طولاً؟", "خفاش النحلة", null, null, 400], ["ع", "ما الكوكب الذي يُعرف بنجمة الصباح والمساء؟", "الزهرة", null, null, 400]];BANK=BANK.concat(_WD.map(function(r){r[0]=subcat(r[0],r[1]);r[6]="d";return r;}));
+var _WD=[["س", "ما اسم والدة النبي ﷺ؟", "آمنة بنت وهب", null, null, 400], ["د", "من هو النبي الذي ألقاه قومه في النار؟", "إبراهيم عليه السلام", null, null, 400], ["د", "من النبي الذي ابتلاه الله بالمرض فصبر وشكر؟", "أيوب عليه السلام", null, null, 400], ["د", "من الملك الموكل بالنفخ في الصور؟", "إسرافيل", null, null, 400], ["ج", "ما أكبر قارة في العالم؟", "آسيا", null, null, 400], ["ج", "ما عاصمة باكستان؟", "إسلام آباد", null, null, 400], ["ث", "ما اسم أصغر قارة؟", "أستراليا", null, null, 400], ["س", "من أول من أسلم من الرجال؟", "أبو بكر الصديق", null, null, 400], ["س", "ما كنية النبي ﷺ؟", "أبو القاسم", null, null, 400], ["س", "من أكثر الصحابة رواية للحديث؟", "أبو هريرة", null, null, 400], ["س", "من قاتل عمر بن الخطاب؟", "أبو لؤلؤة المجوسي", null, null, 400], ["س", "من رأس الكفر الذي قُتل في بدر؟", "أبو جهل", null, null, 400], ["س", "من جمع القرآن في مصحف في عهده؟", "أبو بكر الصديق", null, null, 400], ["س", "كم كان عمر النبي ﷺ حين نزل عليه الوحي؟", "أربعون سنة", null, null, 400], ["س", "ما لقب معاذ بن جبل؟", "أعلمهم بالحلال والحرام", null, null, 400], ["د", "ما أطول آية في القرآن؟", "آية الدين", null, null, 400], ["د", "ما الإحسان؟", "أن تعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك", null, null, 400], ["د", "في أي سورة قصة أصحاب الأخدود؟", "البروج", null, null, 400], ["س", "ما اسم الدابة التي ركبها النبي ﷺ في الإسراء والمعراج؟", "البراق", null, null, 400], ["ج", "ما أصغر دولة عربية مساحة؟", "البحرين", null, null, 400], ["د", "كم عدد أجزاء القرآن؟", "ثلاثون", null, null, 400], ["س", "في أي سنة كان فتح مكة؟", "الثامنة للهجرة", null, null, 400], ["س", "كم استمرت الخلافة الراشدة؟", "ثلاثين عاماً", null, null, 400], ["س", "كم كان عمر النبي ﷺ حين توفي؟", "ثلاث وستون سنة", null, null, 400], ["س", "من كفل النبي ﷺ بعد وفاة أمه؟", "جده عبد المطلب", null, null, 400], ["س", "من مرضعة النبي ﷺ؟", "حليمة السعدية", null, null, 400], ["س", "ما لقب الزبير بن العوام؟", "حواري الرسول", null, null, 400], ["س", "من شاعر الرسول ﷺ؟", "حسان بن ثابت", null, null, 400], ["س", "من صاحب سر الرسول ﷺ؟", "حذيفة بن اليمان", null, null, 400], ["س", "ما لقب عبد الله بن عباس؟", "حبر الأمة", null, null, 400], ["د", "ما السورة التي فيها سجدتان؟", "الحج", null, null, 400], ["ح", "ما أكبر الثدييات على وجه الأرض؟", "الحوت الأزرق", null, null, 400], ["س", "من قائد معركة اليمامة؟", "خالد بن الوليد", null, null, 400], ["د", "كم عدد أركان الإسلام؟", "خمسة", null, null, 400], ["ح", "ما صوت الثور؟", "خوار", null, null, 400], ["ح", "ما الحيوان الذي يقال إنه يرى الملائكة؟", "الديك", null, null, 400], ["ج", "ما عملة الكويت؟", "الدينار", null, null, 400], ["ج", "ما عملة الإمارات؟", "الدرهم", null, null, 400], ["ح", "ما اسم صغير الفيل؟", "الدغفل", null, null, 400], ["س", "ما لقب عثمان بن عفان؟", "ذو النورين", null, null, 400], ["ج", "ما عاصمة المغرب؟", "الرباط", null, null, 400], ["ج", "ما أكبر دولة في العالم مساحة؟", "روسيا", null, null, 400], ["د", "ما الباب الذي يدخل منه الصائمون؟", "الريان", null, null, 400], ["د", "من النبي الذي كانت مهنته النجارة؟", "زكريا عليه السلام", null, null, 400], ["ح", "ما صوت الأسد؟", "زئير", null, null, 400], ["س", "ما لقب فاطمة بنت محمد؟", "الزهراء", null, null, 400], ["ج", "ما عاصمة اليابان؟", "طوكيو", null, null, 400], ["ج", "ما عاصمة ليبيا؟", "طرابلس", null, null, 400], ["س", "من أحب الناس إلى النبي ﷺ من النساء؟", "عائشة", null, null, 400], ["س", "من أول من أسلم من الصبيان؟", "علي بن أبي طالب", null, null, 400], ["س", "من الخليفة الذي جمع الناس على مصحف واحد؟", "عثمان بن عفان", null, null, 400], ["س", "من القائل أنا الذي سمتني أمي حيدرة؟", "علي بن أبي طالب", null, null, 400], ["س", "ما اسم أبي جهل الحقيقي؟", "عمرو بن هشام", null, null, 400], ["د", "من النبي الذي رفعه الله إليه ولا يزال حياً؟", "عيسى عليه السلام", null, null, 400], ["س", "ما لقب عمر بن الخطاب؟", "الفاروق", null, null, 400], ["ج", "ما عاصمة النمسا؟", "فيينا", null, null, 400], ["ث", "ما أصغر دولة في العالم؟", "الفاتيكان", null, null, 400], ["س", "ما معجزة النبي ﷺ الخالدة؟", "القرآن الكريم", null, null, 400], ["د", "ما أجر الصلاة على الجنازة؟", "قيراط", null, null, 400], ["ح", "ما بيت الدجاج؟", "قن", null, null, 400], ["س", "من أول سفير في الإسلام؟", "مصعب بن عمير", null, null, 400], ["ع", "ما الكوكب الأحمر؟", "المريخ", null, null, 400], ["ح", "ما صوت الحمامة؟", "هديل", null, null, 400], ["س", "من قاتل حمزة بن عبد المطلب؟", "وحشي", null, null, 400], ["س", "ما لقب خالد بن الوليد؟", "سيف الله المسلول", null, null, 400], ["س", "ما لقب أبي بن كعب؟", "سيد القراء", null, null, 400], ["س", "من أول شهيدة في الإسلام؟", "سمية بنت خياط", null, null, 400], ["س", "كم استمرت خلافة أبي بكر؟", "سنتين وثلاثة أشهر", null, null, 400], ["س", "في أي سنة كان صلح الحديبية؟", "السادسة للهجرة", null, null, 400], ["د", "كم عدد أركان الإيمان؟", "ستة", null, null, 400], ["ث", "كم عدد قارات العالم؟", "سبع", null, null, 400], ["ح", "ما اسم صغير الأسد؟", "الشبل", null, null, 400], ["د", "ما حكم الحلف بغير الله؟", "شرك أصغر", null, null, 400], ["س", "ما اسم عبد المطلب جد النبي ﷺ؟", "شيبة الحمد", null, null, 400], ["س", "بماذا كان يلقب النبي ﷺ في مكة؟", "الصادق الأمين", null, null, 400], ["س", "ما لقب أبي بكر؟", "الصديق", null, null, 400], ["د", "ما أول ما يحاسب عنه العبد يوم القيامة؟", "الصلاة", null, null, 400], ["د", "ما أصح كتاب بعد القرآن؟", "صحيح البخاري", null, null, 400], ["ح", "ما صوت الحصان؟", "صهيل", null, null, 400], ["ح", "ما صوت الديك؟", "صياح", null, null, 400], ["ج", "ما عاصمة الهند؟", "نيودلهي", null, null, 400], ["ح", "ما صوت الحمار؟", "نهيق", null, null, 400], ["ح", "ما صوت الغراب؟", "نعيق", null, null, 400], ["ح", "ما الحشرة التي سمع سليمان عليه السلام كلامها فتبسّم ضاحكاً؟", "النملة", null, null, 400], ["ع", "ما أبعد كوكب عن الشمس؟", "نبتون", null, null, 400], ["س", "متى وُلد النبي ﷺ؟", "يوم الاثنين في ربيع الأول عام الفيل", "-", null, 400], ["س", "متى توفي النبي ﷺ؟", "يوم الاثنين في ربيع الأول سنة ١١ هـ", "-", null, 400], ["س", "من ثاني الخلفاء الراشدين؟", "عمر بن الخطاب", null, null, 400], ["س", "من ثالث الخلفاء الراشدين؟", "عثمان بن عفان", null, null, 400], ["س", "من رابع الخلفاء الراشدين؟", "علي بن أبي طالب", null, null, 400], ["س", "من أول من لقب بأمير المؤمنين؟", "عمر بن الخطاب", null, null, 400], ["س", "ما أبعد رحلة في تاريخ البشرية؟", "رحلة الإسراء والمعراج", null, null, 400], ["س", "إلى أين كانت الهجرة الأولى للمسلمين؟", "الحبشة", null, null, 400], ["س", "متى كانت غزوة أحد؟", "السنة الثالثة للهجرة", "-", null, 400], ["س", "متى كانت غزوة الخندق؟", "السنة الخامسة للهجرة", "-", null, 400], ["س", "متى كانت غزوة خيبر؟", "السنة السابعة للهجرة", "-", null, 400], ["س", "متى كانت غزوة حنين؟", "السنة الثامنة للهجرة", "-", null, 400], ["س", "متى كانت غزوة تبوك؟", "السنة التاسعة للهجرة", "-", null, 400], ["س", "كم عدد الأحاديث التي رواها أبو هريرة؟", "خمسة آلاف وثلاثمائة وأربعة وسبعون حديثاً", null, null, 400], ["س", "كم عدد الأحاديث التي روتها عائشة؟", "ألفان ومئتان وعشرة أحاديث", null, null, 400], ["س", "كم استمرت خلافة عمر بن الخطاب؟", "عشر سنوات وستة أشهر", null, null, 400], ["س", "كم استمرت خلافة علي بن أبي طالب؟", "أربع سنوات وتسعة أشهر", null, null, 400], ["س", "كم استمرت خلافة الحسن بن علي؟", "ستة أشهر", null, null, 400], ["س", "كم عدد إخوة نبي الله يوسف؟", "أحد عشر أخاً", null, null, 400], ["د", "من هم أولو العزم من الرسل؟", "محمد وموسى ونوح وإبراهيم وعيسى", "-", null, 400], ["د", "من أكثر الأنبياء ذكراً في القرآن؟", "موسى عليه السلام", null, null, 400], ["د", "أكمل الحديث: البخيل من ذُكرت عنده فلم...", "يصلِّ علي", null, null, 400], ["د", "أكمل الحديث: خيركم من تعلم...", "القرآن وعلمه", null, null, 400], ["د", "أكمل الحديث: العهد الذي بيننا وبينهم...", "الصلاة", null, null, 400], ["د", "على من أنزل الإنجيل؟", "عيسى عليه السلام", null, null, 400], ["د", "على من أنزل القرآن؟", "محمد ﷺ", null, null, 400], ["د", "من الملك الموكل بإنزال الوحي؟", "جبريل عليه السلام", null, null, 400], ["د", "كم عدد سور القرآن الكريم؟", "مئة وأربع عشرة سورة", null, null, 400], ["د", "ما شروط قبول العمل؟", "الإخلاص والمتابعة", null, null, 400], ["د", "كم عدد شروط الصلاة؟", "تسعة", null, null, 400], ["د", "كم عدد أركان الصلاة؟", "أربعة عشر", null, null, 400], ["د", "كم عدد واجبات الصلاة؟", "ثمانية", null, null, 400], ["د", "كم عدد مبطلات الصلاة؟", "سبعة", null, null, 400], ["د", "ما أقسام التوحيد؟", "توحيد الربوبية والألوهية والأسماء والصفات", "-", null, 400], ["د", "ما التوكل على الله؟", "الاعتماد الصادق على الله مع فعل الأسباب", "-", null, 400], ["د", "من القوم الذين أمرهم الله أن يذبحوا بقرة؟", "بنو إسرائيل", null, null, 400], ["د", "كم سورة في جزء عم؟", "سبع وثلاثون", null, null, 400], ["د", "كم عدد أحزاب القرآن؟", "ستون حزباً", null, null, 400], ["د", "ما القيراط؟", "جبل من الحسنات", null, null, 400], ["ت", "متى بدأت الحرب العالمية الأولى؟", "عام ١٩١٤م", "-", null, 400], ["ت", "متى انتهت الحرب العالمية الأولى؟", "عام ١٩١٨م", "-", null, 400], ["ت", "متى بدأت الحرب العالمية الثانية؟", "عام ١٩٣٩م", "-", null, 400], ["ت", "متى انتهت الحرب العالمية الثانية؟", "عام ١٩٤٥م", "-", null, 400], ["ت", "من دول المحور في الحرب العالمية الثانية؟", "ألمانيا وإيطاليا واليابان", null, null, 400], ["ت", "من دول الحلفاء في الحرب العالمية الثانية؟", "بريطانيا والولايات المتحدة والاتحاد السوفيتي", null, null, 400], ["ت", "كم استمرت الدولة الأموية؟", "نحو تسعين عاماً", "-", null, 400], ["ج", "ما عاصمة فلسطين؟", "القدس", null, null, 400], ["ج", "ما عملة عُمان؟", "الريال العماني", null, null, 400], ["ج", "ما عملة مصر؟", "الجنيه المصري", null, null, 400], ["ج", "ما عملة سويسرا؟", "الفرنك السويسري", null, null, 400], ["ج", "ما عملة المغرب؟", "الدرهم المغربي", null, null, 400], ["ج", "ما عملة تركيا؟", "الليرة التركية", null, null, 400], ["ج", "ما عملة السودان؟", "الجنيه السوداني", null, null, 400], ["ح", "ما اسم ذكر الضفدع؟", "العلجوم", null, null, 400], ["ح", "ما اسم صغير الدب؟", "الديسم", null, null, 400], ["ح", "ما اسم صغير الضب؟", "الحسل", null, null, 400], ["ع", "كم عدد المسلمين في العالم تقريباً؟", "ملياران", null, null, 400], ["ث", "لغز: من الذي يرى الصديق والعدو بعين واحدة؟", "الأعور", null, null, 400], ["ث", "ما الوضع الوحيد الذي يرى فيه الأعمى؟", "الحلم", null, null, 400], ["ث", "ما الشيء الذي كلما أخذت منه زاد؟", "الحفرة", null, null, 400], ["س", "من أول زوجة للنبي ﷺ؟", "خديجة بنت خويلد", null, null, 400], ["د", "ما أفضل الملائكة؟", "جبريل عليه السلام", null, null, 400], ["د", "ما كتاب داود عليه السلام؟", "الزبور", null, null, 400], ["ح", "أي حيوانين يقال إنهما يريان الشياطين؟", "الحمار والكلب", null, null, 400], ["ث", "ما أكثر دولة سكاناً في العالم؟", "الهند", null, null, 400], ["س", "من أحب النساء إلى رسول الله ﷺ كما في حديث عمرو بن العاص؟", "عائشة رضي الله عنها", "ع", null, 400], ["س", "ما اسم الرحلة التي أُسري فيها بالنبي ﷺ من مكة إلى بيت المقدس ثم عُرج به إلى السماء؟", "الإسراء والمعراج", null, null, 400], ["س", "في أي سنة هجرية كانت معركة اليمامة على قول الطبري وخليفة بن خياط؟", "١١هـ", "-", null, 400], ["س", "من مدّعي النبوة الذي قُتل في معركة اليمامة؟", "مسيلمة الكذاب", "-", null, 400], ["ت", "كم عاماً استمرت الدولة الأموية في المشرق تقريباً؟", "نحو ٩٠ عاماً (٤١–١٣٢هـ)", "-", null, 400], ["ت", "كم عاماً استمرت الخلافة العباسية في بغداد تقريباً؟", "نحو ٥٢٤ عاماً (١٣٢–٦٥٦هـ)", "-", null, 400], ["ت", "كم عدد ضحايا الحرب العالمية الأولى؟", "نحو ١٧ مليوناً", "-", null, 400], ["ت", "كم عدد ضحايا الحرب العالمية الثانية؟", "أكثر من ٦٠ مليوناً تقريباً", "-", null, 400], ["ت", "ما هو وعد بلفور؟", "تصريح بريطاني يؤيد إقامة وطن قومي لليهود في فلسطين", "-", null, 400], ["ت", "في أي سنة صدر وعد بلفور؟", "١٩١٧م", "-", null, 400], ["د", "كم عدد شروط الصلاة عند الحنابلة؟", "٩ شروط", "-", null, 400], ["د", "كم عدد أركان الصلاة عند الحنابلة؟", "١٤ ركناً", "-", null, 400], ["د", "كم عدد واجبات الصلاة عند الحنابلة؟", "٨ واجبات", "-", null, 400], ["د", "هل الأكل أو الشرب عمداً يبطل الصلاة؟", "نعم، بإجماع أهل العلم", "-", null, 400], ["د", "ما شروط الصلاة التسعة عند الحنابلة؟", "الإسلام، العقل، التمييز، الطهارة من النجاسة، الطهارة من الحدث، دخول الوقت، ستر العورة، استقبال القبلة، النية", "-", null, 400], ["د", "ما أركان الصلاة الأربعة عشر عند الحنابلة؟", "القيام مع القدرة، تكبيرة الإحرام، قراءة الفاتحة، الركوع، الرفع والاعتدال، السجود على الأعضاء السبعة، الرفع من السجود، الجلسة بين السجدتين، الطمأنينة، الترتيب والموالاة، التشهد الأخير، الجلوس له، الصلاة على النبي، التسليمتان", "-", null, 400], ["د", "ما واجبات الصلاة الثمانية عند الحنابلة؟", "التكبيرات عدا تكبيرة الإحرام، سمع الله لمن حمده، ربنا ولك الحمد، سبحان ربي العظيم، سبحان ربي الأعلى، ربي اغفر لي بين السجدتين، التشهد الأول، الجلوس له", "-", null, 400], ["د", "اذكر بعض مبطلات الصلاة", "الكلام العمد، الضحك، الأكل والشرب، انكشاف العورة عمداً، الانحراف عن القبلة، العبث المتوالي، انتقاض الوضوء", "-", null, 400], ["د", "من الملك المشهور عند العلماء بأنه صاحب الصور الذي ينفخ فيه يوم القيامة؟", "إسرافيل عليه السلام", null, null, 400], ["د", "ما الكنية التي كانت قريش تكني بها أبا جهل قبل الإسلام؟", "أبو الحكم", null, null, 400], ["د", "من الصحابي الذي ذهب ينظر ما صنع أبو جهل يوم بدر فوجده قد ضربه ابنا عفراء؟", "عبد الله بن مسعود", null, null, 400], ["د", "كم عدد آيات سورة الفاتحة؟", "٧ آيات", "-", null, 400], ["د", "كم عدد آيات سورة يس؟", "٨٣ آية", "-", null, 400], ["د", "كم عدد مواضع سجود التلاوة في مصحف المدينة النبوية؟", "١٥ موضعاً", "-", null, 400], ["د", "كم عدد آيات القرآن الكريم (بالعدّ الكوفي، رواية حفص)؟", "٦٢٣٦ آية", "-", null, 400], ["ح", "ما اسم صوت الذباب؟", "طنين", "-", null, 400], ["ح", "ما أصغر الثدييات طولاً؟", "خفاش النحلة", null, null, 400], ["ع", "ما الكوكب الذي يُعرف بنجمة الصباح والمساء؟", "الزهرة", null, null, 400]];BANK=BANK.concat(_WD.map(function(r){r[0]=subcat(r[0],r[1]);r[6]="d";return r;}));
 
 window.WSOLO=true;window.WOFFILE=true;
 /* ===== رسومات الألعاب والتصنيفات ===== */
@@ -1957,7 +1985,7 @@ function hq(s){var h=5381;s=String(s);for(var i=0;i<s.length;i++)h=((h<<5)+h+s.c
 var SEENK="wg_seen_"+BR.id,SEEN={},seenT=null;
 try{SEEN=JSON.parse(localStorage.getItem(SEENK)||"{}")||{};}catch(e){SEEN={};}
 function isSeen(k){return !!(SEEN[k]||(typeof G!=="undefined"&&G&&G.sn&&G.sn[k]));}
-function markSeen(k){SEEN[k]=Date.now();try{if(ROOM&&L.mode!=="player"){G.sn=G.sn||{};G.sn[k]=1;}}catch(e){}clearTimeout(seenT);seenT=setTimeout(seenSave,1500);}
+function markSeen(k){SEEN[k]=Date.now();try{if(ROOM&&L.mode!=="player"){G.sn=G.sn||{};G.sn[k]=1;var _ks=Object.keys(G.sn);if(_ks.length>700)_ks.slice(0,_ks.length-700).forEach(function(x){delete G.sn[x];});}}catch(e){}clearTimeout(seenT);seenT=setTimeout(seenSave,1500);}
 function seenSave(){try{localStorage.setItem(SEENK,JSON.stringify(SEEN));}catch(e){}if(DB&&CANEDIT)DB.collection("meta").doc("seen").set({k:SEEN}).catch(function(){});}
 function seenMerge(m){if(!m)return;Object.keys(m).forEach(function(k){if(!SEEN[k]||SEEN[k]<m[k])SEEN[k]=m[k];});try{localStorage.setItem(SEENK,JSON.stringify(SEEN));}catch(e){}}
 function seenCount(){return Object.keys(SEEN).length;}
@@ -2011,13 +2039,13 @@ function resultImg(cb){
   x.direction="rtl";x.textAlign="center";x.fillStyle="#17121b";
   var y=60;if(img){var s=Math.min(260/img.width,200/img.height);x.drawImage(img,(W-img.width*s)/2,y,img.width*s,img.height*s);y+=img.height*s+30;}else y+=40;
   x.font="900 78px "+F;x.fillText(BR.logo?"نتائج الليلة":BR.name+" — نتائج الليلة",W/2,y+60);
-  x.font="600 34px "+F;x.fillStyle="#4b4256";x.fillText(new Date().toLocaleDateString("ar-SA",{weekday:"long",year:"numeric",month:"long",day:"numeric"}),W/2,y+112);
+  x.font="600 34px "+F;x.fillStyle="#4b4256";x.fillText(dualDate(true),W/2,y+112);
   y=top;var rk=0,pv=null;
   l.forEach(function(t,k){if(t.s!==pv){rk=k+1;pv=t.s;}var X=90,Y=y+k*140,Wd=W-180,Hh=112;
-   x.fillStyle="#17121b";rr(x,X+10,Y+10,Wd,Hh,26);x.fill();x.fillStyle=k===0?COL[t.i%8]:"#ffffff";rr(x,X,Y,Wd,Hh,26);x.fill();x.lineWidth=6;x.strokeStyle="#17121b";x.stroke();
+   x.fillStyle="#17121b";rr(x,X+10,Y+10,Wd,Hh,26);x.fill();var HL=k===0&&(t.s||0)>0;x.fillStyle=HL?COL[t.i%8]:"#ffffff";rr(x,X,Y,Wd,Hh,26);x.fill();x.lineWidth=6;x.strokeStyle="#17121b";x.stroke();
    x.fillStyle=COL[t.i%8];x.beginPath();x.arc(X+Wd-62,Y+Hh/2,38,0,7);x.fill();x.stroke();
    x.fillStyle="#17121b";x.font="900 46px "+F;x.textAlign="center";x.fillText(ar(rk),X+Wd-62,Y+Hh/2+16);
-   x.textAlign="right";x.font="800 46px "+F;x.fillText((rk===1?"🏆 ":"")+t.n,X+Wd-120,Y+Hh/2+16);
+   x.textAlign="right";x.font="800 46px "+F;x.fillStyle=HL?inkOn(COL[t.i%8]):"#17121b";x.fillText((rk===1&&HL?"🏆 ":"")+t.n,X+Wd-120,Y+Hh/2+16);
    x.textAlign="left";x.font="900 56px "+F;x.fillText(ar(t.s),X+36,Y+Hh/2+20);});
   x.textAlign="center";x.font="700 32px "+F;x.fillStyle="#4b4256";var ex=[];if(NR)ex.push(ar(NR)+" جولة");if(G.fast)ex.push("⚡ أسرع جرس: "+G.fast.n);try{var st=starOf();if(st)ex.push("⭐ نجم السهرة: "+(st.n||st.name||st));}catch(e){}x.fillText(ex.join("  •  "),W/2,y+l.length*140+40);
   x.textAlign="center";x.font="700 30px "+F;x.fillStyle="#4b4256";x.fillText(BR.name,W/2,H-50);
@@ -2108,11 +2136,11 @@ function vCT(){
  var h=topbar()+'<h1>🔢 تحدي العدّ</h1><p class="muted">كل فريق يقول كم يقدر يذكر، واللي يقول أكثر ياخذ التحدي. إذا ذكر العدد اللي قاله كسب نقاطه، وإذا ما قدر تروح النقاط للفريق الثاني.</p>';
  h+='<div class="card" style="text-align:center"><span class="chip">الموضوع</span><h2 style="font-size:1.6rem;margin:10px 0">'+esc(it[0])+'</h2>'+peekBox(ar(ref.length)+' إجابة: '+ref.map(esc).join('، '))+'</div>';
  if(c.st==="bid"){
-  h+='<div class="card" style="text-align:center"><div class="ctnum">'+ar(c.claim)+'</div><div class="muted">'+(c.team>=0?'آخر عدد قاله: <b style="color:'+COL[c.team%8]+'">'+esc(tname(c.team))+'</b>':'مين يبدأ؟ اضغط على الفريق اللي رفع العدد')+'</div><div class="step" style="justify-content:center;margin:10px 0"><button data-a="ctc" data-v="-1">−</button><button data-a="ctc" data-v="1">+</button></div><div class="top" style="justify-content:center">';
+  h+='<div class="card" style="text-align:center"><div class="ctnum">'+ar(c.claim)+'</div><div class="muted">'+(c.team>=0?'آخر عدد قاله: <b style="color:'+tc(COL[c.team%8])+'">'+esc(tname(c.team))+'</b>':'مين يبدأ؟ اضغط على الفريق اللي رفع العدد')+'</div><div class="step" style="justify-content:center;margin:10px 0"><button data-a="ctc" data-v="-1">−</button><button data-a="ctc" data-v="1">+</button></div><div class="top" style="justify-content:center">';
   G.teams.forEach(function(t,i){h+='<button class="sm'+(c.team===i?' g':'')+'" style="'+(c.team===i?'':'background:'+COL[i%8]+';color:'+inkOn(COL[i%8])+'')+'" data-a="ctb" data-t="'+i+'">'+esc(tname(i))+' يقول '+ar(c.team===i?c.claim:c.claim+1)+'</button>';});
   h+='</div></div><div class="card"><div class="opt"><span class="n">⏱ وقت التحدي</span><button class="sm" data-a="ctt">'+tLbl(c.t)+'</button></div></div><button class="g" style="width:100%;padding:14px" data-a="ctgo" '+(c.team>=0&&c.claim>0?'':'disabled')+'>ابدأ التحدي ⏱</button><button style="width:100%;margin-top:8px" data-a="ctnx">🔁 موضوع آخر</button>';}
  else if(c.st==="go"){
-  h+='<div class="card" style="text-align:center"><div class="muted"><b style="color:'+COL[c.team%8]+'">'+esc(tname(c.team))+'</b> يذكر '+ar(c.claim)+'</div>'+(c.t?tmHtml():'')+'<div class="ctnum'+(c.n>=c.claim?' ok':'')+'">'+ar(c.n)+' / '+ar(c.claim)+'</div><div class="top" style="justify-content:center"><button class="g" style="font-size:1.4rem;padding:14px 30px" data-a="ctn" data-v="1">+١ صحيحة</button><button data-a="ctn" data-v="-1">−١</button></div></div>';
+  h+='<div class="card" style="text-align:center"><div class="muted"><b style="color:'+tc(COL[c.team%8])+'">'+esc(tname(c.team))+'</b> يذكر '+ar(c.claim)+'</div>'+(c.t?tmHtml():'')+'<div class="ctnum'+(c.n>=c.claim?' ok':'')+'">'+ar(c.n)+' / '+ar(c.claim)+'</div><div class="top" style="justify-content:center"><button class="g" style="font-size:1.4rem;padding:14px 30px" data-a="ctn" data-v="1">+١ صحيحة</button><button data-a="ctn" data-v="-1">−١</button></div></div>';
   h+='<div class="top"><button class="g" style="flex:1;padding:13px" data-a="ctok">✓ نجحوا</button><button style="flex:1;padding:13px" data-a="ctfail">✗ ما نجحوا</button></div>';}
  else{
   if(c.st==="ok")h+='<div class="win"><span>🏆 نجح التحدي</span><b>'+esc(tname(c.team))+'</b><span>+'+ar(c.claim)+' نقاط</span></div>';
@@ -2191,7 +2219,7 @@ function pickSheet(){var p=L.pick;if(!p)return "";var nm=(L.names[p.i]||"").trim
  else{var cc=setupCol(p.i);h+='<div class="pickgrid">'+TPAL.map(function(c){return '<button class="swatch'+(c===cc?' on':'')+'" style="background:'+c+'" data-a="pickcol" data-v="'+c+'" aria-label="'+c+'"></button>';}).join('')+'</div><button class="sm" style="margin-top:10px" data-a="pickcol" data-v="-">↺ اللون الأصلي</button>';}
  return h+'</div></div>';}
 
-function inkOn(h){h=String(h||"").replace("#","");if(h.length!==6)return "#17121b";var r=parseInt(h.substr(0,2),16),g=parseInt(h.substr(2,2),16),b=parseInt(h.substr(4,2),16);return (0.299*r+0.587*g+0.114*b)>140?"#17121b":"#fff";}
+function inkOn(h){h=String(h||"").replace("#","");if(h.length!==6)return "#17121b";var c=[0,2,4].map(function(i){var v=parseInt(h.substr(i,2),16)/255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});var L=0.2126*c[0]+0.7152*c[1]+0.0722*c[2];var cw=1.05/(L+0.05),cd=(L+0.05)/(0.0074+0.05);return cd>=cw?"#17121b":"#fff";}
 
 /* ===== نقاط كل لعبة + نقاط الجولات ===== */
 function swGame(id){G.gs=G.gs||{};if(G.game&&G.teams.length)G.gs[G.game]=G.teams.map(function(t){return t.s||0;});G.game=id;var a=G.gs[id]||[];G.teams.forEach(function(t,i){t.s=a[i]||0;});}
@@ -2230,10 +2258,17 @@ function asgCheck(){if(L.mode!=="player"||!G.asg||G.asg.at===L.asgAt)return;L.as
 /* ===== سؤال الحسم ===== */
 function vTBK(){var tb=G.tbk;if(!tb){G.v="home";return vHome();}var r=Q(tb.id)||[],o=G.bz.open?bzList():[];
  var h='<div class="bar"><b>⚔️ سؤال الحسم</b><div class="sp"></div><button class="sm" data-a="tbkx">إلغاء</button></div>';
- h+='<div class="card" style="text-align:center"><div class="muted">بين: '+tb.teams.map(function(i){return '<b style="color:'+COL[i%8]+'">'+esc(tname(i))+'</b>';}).join(' و ')+'</div><h1 style="font-size:1.7rem;margin:14px 0">'+esc(r[1]||"")+'</h1>'+(tb.rev?'<div class="win" style="display:block"><b>'+esc(r[2]||"")+'</b></div>':'<button class="g" data-a="tbkrv">👁️ اكشف الجواب</button>')+'</div>';
+ h+='<div class="card" style="text-align:center"><div class="muted">بين: '+tb.teams.map(function(i){return '<b style="color:'+tc(COL[i%8])+'">'+esc(tname(i))+'</b>';}).join(' و ')+'</div><h1 style="font-size:1.7rem;margin:14px 0">'+esc(r[1]||"")+'</h1>'+(tb.rev?'<div class="win" style="display:block"><b>'+esc(r[2]||"")+'</b></div>':'<button class="g" data-a="tbkrv">👁️ اكشف الجواب</button>')+'</div>';
  if(ROOM)h+='<div class="card"><b>🔔 أول من ضغط:</b> '+(o.length?esc(tname(o[0])):'<span class="muted">ما أحد للحين</span>')+'</div>';
  h+='<div class="card"><b>مين جاوب صح؟</b><div class="top" style="margin-top:8px">'+tb.teams.map(function(i){return '<button class="g" style="background:'+COL[i%8]+';color:'+inkOn(COL[i%8])+'" data-a="tbkw" data-v="'+i+'">'+emb(i)+' '+esc(tname(i))+'</button>';}).join('')+'<button class="sm" data-a="tbknx">🔄 سؤال ثاني</button></div><p class="muted" style="font-size:.85rem;margin:6px 0 0">الفائز ياخذ نقطة تكسر التعادل، وبعدها ترجع لتأكيد ختام الجولة.</p></div>';
  return h;}
+function tc(c){return "color-mix(in srgb,"+c+" var(--tcm,100%),#fff)";}
+function a11y(){try{document.querySelectorAll(".rk,.kos,.chip").forEach(function(e){var m=(getComputedStyle(e).backgroundColor||"").match(/\d+(\.\d+)?/g);if(!m||m.length<3||(m.length>3&&+m[3]<0.5))return;var hx="#"+m.slice(0,3).map(function(v){return ("0"+Math.round(+v).toString(16)).slice(-2);}).join("");e.style.color=inkOn(hx);});}catch(_){}var M={bzp:"الجرس",hxc:"خلية",np:"عدد اللاعبين",nt:"عدد الأفرقة",sas:"عدد السعالي"};
+ document.querySelectorAll("[data-a]").forEach(function(e){if(e.getAttribute("aria-label"))return;var a=e.dataset.a,t=(e.textContent||"").trim();if(!M[a])return;var s=t==="+"?"زيادة ":t==="−"||t==="-"?"إنقاص ":"";e.setAttribute("aria-label",s+M[a]+(a==="hxc"&&t?" "+t:""));});}
+
+function dualDate(wd){var d=new Date(),h="",g="";try{h=d.toLocaleDateString("ar-SA-u-ca-islamic-umalqura-nu-arab",{year:"numeric",month:"long",day:"numeric"});}catch(e){}try{g=d.toLocaleDateString("ar-SA-u-ca-gregory-nu-arab",{year:"numeric",month:"long",day:"numeric"});}catch(e){}
+ if(!/هـ/.test(h)&&h)h+=" هـ";var w="";if(wd)try{w=d.toLocaleDateString("ar-SA",{weekday:"long"})+"، ";}catch(e){}
+ if(!h||h===g)return w+g;return w+h+"\u200F، "+g+"م\u200F";}
 
 /* ===== أدوات مشتركة ===== */
 function peersAt(key,round){if(!ROOM)return [];return ROOM.peers().filter(function(p){var pr=p.presence||{};return pr[key]===round&&typeof pr.team==="number"&&pr.team<G.teams.length;});}
@@ -2286,7 +2321,7 @@ function vTB(){
   h+='<div class="card"><h2>الدور على</h2><div class="top">'+G.teams.map(function(_,t){return '<button class="sm'+(b.team===t?' g':'')+'" data-a="tbteam" data-t="'+t+'">'+emb(t)+esc(tname(t))+'</button>';}).join('')+'</div><div class="opt"><span class="n">⏱ وقت الدور</span><button class="sm" data-a="tbt">'+tLbl(b.t)+'</button></div></div>';
   return h+bigBtn("tbgo","▶️ ابدأ دور "+esc(tname(b.team)))+'<div style="height:80px"></div>';}
  var c=TABOO[b.cur];
- h+='<div class="card" style="text-align:center"><div class="muted">يشرح الحين: <b style="color:'+COL[b.team%8]+'">'+esc(tname(b.team))+'</b></div>'+(b.t?tmHtml():'')+'<div class="ctnum">'+ar(b.cnt)+'</div><div class="muted">كلمات صح</div>'+(L.presenter?'<div class="tbcard"><b>'+esc(c[0])+'</b><div>'+c[1].map(function(w){return '<span>🚫 '+esc(w)+'</span>';}).join('')+'</div></div>':'<p class="muted">البطاقة تطلع للشارح فقط</p>')+'</div>';
+ h+='<div class="card" style="text-align:center"><div class="muted">يشرح الحين: <b style="color:'+tc(COL[b.team%8])+'">'+esc(tname(b.team))+'</b></div>'+(b.t?tmHtml():'')+'<div class="ctnum">'+ar(b.cnt)+'</div><div class="muted">كلمات صح</div>'+(L.presenter?'<div class="tbcard"><b>'+esc(c[0])+'</b><div>'+c[1].map(function(w){return '<span>🚫 '+esc(w)+'</span>';}).join('')+'</div></div>':'<p class="muted">البطاقة تطلع للشارح فقط</p>')+'</div>';
  h+='<div class="top"><button class="g" style="flex:2;padding:16px;font-size:1.2rem" data-a="tbok">✓ صح</button><button style="flex:1" data-a="tbsk">⏭️ تخطي</button><button style="flex:1" data-a="tbno">🚫 قال ممنوعة</button></div>';
  return h+'<button style="width:100%;margin-top:8px" data-a="tbend">⏹️ انتهى الدور</button><div style="height:80px"></div>';
 }
@@ -2331,7 +2366,7 @@ function vBL(){
   h+='<div class="card"><h2>الدور على</h2><div class="top">'+G.teams.map(function(_,t){return '<button class="sm'+(b.team===t?' g':'')+'" data-a="blteam" data-t="'+t+'">'+emb(t)+esc(tname(t))+'</button>';}).join('')+'</div><div class="opt"><span class="n">⏱ وقت كل فريق</span><button class="sm" data-a="blt">'+tLbl(b.t)+'</button></div></div>';
   return h+bigBtn("blgo","⚡ ابدأ دور "+esc(tname(b.team)))+'<div style="height:80px"></div>';}
  var r=Q(b.q);
- h+='<div class="card" style="text-align:center"><div class="muted">يجاوب: <b style="color:'+COL[b.team%8]+'">'+esc(tname(b.team))+'</b> · صح: <b>'+ar(b.n)+'</b></div>'+(b.t>0?tmHtml():'')+'<h2 style="font-size:1.6rem;margin:12px 0">'+(r?esc(r[1]):'')+'</h2>'+(r?peekBox(esc(r[2])):'')+(b.prev?'<div class="muted">الجواب السابق: <b>'+esc(b.prev)+'</b></div>':'')+'</div>';
+ h+='<div class="card" style="text-align:center"><div class="muted">يجاوب: <b style="color:'+tc(COL[b.team%8])+'">'+esc(tname(b.team))+'</b> · صح: <b>'+ar(b.n)+'</b></div>'+(b.t>0?tmHtml():'')+'<h2 style="font-size:1.6rem;margin:12px 0">'+(r?esc(r[1]):'')+'</h2>'+(r?peekBox(esc(r[2])):'')+(b.prev?'<div class="muted">الجواب السابق: <b>'+esc(b.prev)+'</b></div>':'')+'</div>';
  h+='<div class="top"><button class="g" style="flex:2;padding:18px;font-size:1.3rem" data-a="blok">✓ صح</button><button style="flex:1;padding:18px" data-a="blsk">⏭️ تخطي</button></div><button style="width:100%;margin-top:8px" data-a="blend">⏹️ انتهى الدور</button>';
  return h+'<div style="height:80px"></div>';}
 
@@ -2501,7 +2536,7 @@ function optsFor(id){var r=Q(id);if(!r)return {o:[],c:0};var F0=qFeat(r[1]);var 
   var w=a.split(/\s+/).length,s=0,F=qFeat(q[1]);if(q[0]===r[0])s+=2;if(F.w===F0.w)s+=1.5;if(F.w2===F0.w2)s+=3;F0.k.forEach(function(k){if(F.k.indexOf(k)>=0)s+=4;});s+=w===wc?2:Math.abs(w-wc)===1?1:-1;var rt=a.length/Math.max(1,len);if(rt>.65&&rt<1.5)s+=2;if(/^[\d٠-٩]/.test(a)===num)s+=num?4:1;else s-=4;if(/^ال/.test(a)===al)s+=1;s+=Math.random()*1.5;sc.push([s,a]);});
  sc.sort(function(a,b){return b[0]-a[0];});var top=shuf(sc.slice(0,8)).slice(0,3).map(function(x){return x[1];});
  var o=shuf(top.concat([ans]));return {o:o,c:o.indexOf(ans)};}
-var KSH=["▲","◆","●","■"],KCL=["#e2475a","#2a6fdb","#e8a10c","#1d9e6a"];
+var KSH=["▲","◆","●","■"],KCL=["#d23447","#2a62d0","#b5650a","#16855a"];
 function optTiles(o,c,opt){opt=opt||{};return '<div class="kopts">'+o.map(function(t,i){var cls="kopt"+(opt.rev?(i===c?" ok":" no"):"")+(opt.hide&&opt.hide.indexOf(i)>=0?" gone":"")+(opt.sel===i?" sel":"");
  return '<'+(opt.btn?'button data-a="'+opt.btn+'" data-v="'+i+'"':'div')+' class="'+cls+'" style="--kc:'+KCL[i]+'"><span class="ksh">'+KSH[i]+'</span><span class="ktx">'+esc(t)+'</span>'+(opt.dist?'<span class="kd">'+ar(opt.dist[i]||0)+'</span>':'')+'</'+(opt.btn?'button':'div')+'>';}).join('')+'</div>';}
 
@@ -2563,8 +2598,8 @@ function vRH(){
  if(x.log)h+='<p style="text-align:center;font-weight:900">'+esc(x.log)+'</p>';
  if(x.st==="end")return h+'<div class="win"><span>🏁 وصل أول</span><b>'+esc(tname(x.win))+'</b><span>+٥ نقاط</span></div>'+bigBtn("rhgo","🔄 رحلة جديدة")+'<div style="height:80px"></div>';
  var t=x.turn;
- if(x.st==="pick")return h+'<div class="card" style="text-align:center"><div class="muted">الدور على</div><h2 style="color:'+COL[t%8]+'">'+emb(t)+esc(tname(t))+'</h2><p class="muted">اختر الصعوبة:</p><div class="top" style="justify-content:center"><button class="g" data-a="rhlv" data-v="200">سهل · محطة</button><button class="g" data-a="rhlv" data-v="400">متوسط · ٢</button><button class="g" data-a="rhlv" data-v="600">صعب · ٣</button></div></div><div style="height:80px"></div>';
- var r=Q(x.q);h+='<div class="card" style="text-align:center"><div class="muted"><b style="color:'+COL[t%8]+'">'+esc(tname(t))+'</b> · '+(x.lv===600?'صعب':x.lv===400?'متوسط':'سهل')+'</div>'+genTimer()+'<h2 style="font-size:1.5rem">'+(r?esc(r[1]):'')+'</h2>'+(x.st==="rev"?'<div class="win" style="margin:8px 0 0"><b>'+(r?esc(r[2]):'')+'</b></div>':(r?peekBox(esc(r[2])):''))+'</div>';
+ if(x.st==="pick")return h+'<div class="card" style="text-align:center"><div class="muted">الدور على</div><h2 style="color:'+tc(COL[t%8])+'">'+emb(t)+esc(tname(t))+'</h2><p class="muted">اختر الصعوبة:</p><div class="top" style="justify-content:center"><button class="g" data-a="rhlv" data-v="200">سهل · محطة</button><button class="g" data-a="rhlv" data-v="400">متوسط · ٢</button><button class="g" data-a="rhlv" data-v="600">صعب · ٣</button></div></div><div style="height:80px"></div>';
+ var r=Q(x.q);h+='<div class="card" style="text-align:center"><div class="muted"><b style="color:'+tc(COL[t%8])+'">'+esc(tname(t))+'</b> · '+(x.lv===600?'صعب':x.lv===400?'متوسط':'سهل')+'</div>'+genTimer()+'<h2 style="font-size:1.5rem">'+(r?esc(r[1]):'')+'</h2>'+(x.st==="rev"?'<div class="win" style="margin:8px 0 0"><b>'+(r?esc(r[2]):'')+'</b></div>':(r?peekBox(esc(r[2])):''))+'</div>';
  h+=x.st==="q"?bigBtn("rhrv","👀 اعرض الجواب"):'<div class="top"><button class="g" style="flex:1;padding:14px" data-a="rhok">✓ صح</button><button style="flex:1;padding:14px" data-a="rhno">✗ خطأ</button></div>';
  return h+'<div style="height:80px"></div>';}
 
@@ -2580,7 +2615,7 @@ function vLD(){
  if(!x.on){h+='<p class="muted">متسابق واحد ('+TW()+') قدام الكل: ١٥ سؤال تصعب تدريجياً، ونقاطها تكبر لين ١٠٠٠. عند السؤال الخامس والعاشر محطات أمان. عنده ٣ وسائل مساعدة: حذف إجابتين، اسأل الجمهور (يصوّتون من جوالاتهم)، واتصال بصديق. يقدر ينسحب بنقاطه متى ما بغى.</p><div class="card"><h2>مين المتسابق؟</h2><div class="top">'+G.teams.map(function(_,t){return '<button class="sm g" style="background:'+COL[t%8]+';color:'+inkOn(COL[t%8])+'" data-a="ldgo" data-t="'+t+'">'+emb(t)+esc(tname(t))+'</button>';}).join('')+'</div></div>';return h+'<div style="height:80px"></div>';}
  var lad='<div class="ladder">'+LADP.map(function(p,i){return '<div class="'+(i===x.step&&x.st!=="end"?'cur ':'')+(i<x.step?'done ':'')+(LADSAFE.indexOf(i)>=0?'safe':'')+'"><span>'+ar(i+1)+'</span><b>'+ar(p)+'</b></div>';}).reverse().join('')+'</div>';
  if(x.st==="end")return h+'<div class="win"><span>'+esc(x.why||"")+'</span><b>'+esc(tname(x.team))+'</b><span>'+ar(x.res)+' نقطة</span></div>'+lad+bigBtn("ldnew","🔄 متسابق جديد")+'<div style="height:80px"></div>';
- var r=Q(x.q);h+='<div class="ldwrap"><div class="ldmain"><div class="card" style="text-align:center"><div class="muted">المتسابق: <b style="color:'+COL[x.team%8]+'">'+esc(tname(x.team))+'</b> · السؤال '+ar(x.step+1)+' على '+ar(LADP[x.step])+' نقطة</div>'+(x.call?tmHtml():genTimer())+'<h2 style="font-size:1.5rem">'+(r?esc(r[1]):'')+'</h2></div>';
+ var r=Q(x.q);h+='<div class="ldwrap"><div class="ldmain"><div class="card" style="text-align:center"><div class="muted">المتسابق: <b style="color:'+tc(COL[x.team%8])+'">'+esc(tname(x.team))+'</b> · السؤال '+ar(x.step+1)+' على '+ar(LADP[x.step])+' نقطة</div>'+(x.call?tmHtml():genTimer())+'<h2 style="font-size:1.5rem">'+(r?esc(r[1]):'')+'</h2></div>';
  h+=optTiles(x.opts,x.ci,{rev:x.st==="rev",hide:x.hide,sel:x.sel,btn:x.st==="q"?"ldsel":"",dist:x.aud});
  if(x.st==="q"){h+='<div class="top" style="justify-content:center"><button class="sm" data-a="ldh" '+(x.life.h?'disabled':'')+'>½ حذف إجابتين</button><button class="sm'+(x.aud?' g':'')+'" data-a="lda" '+(x.life.a&&!x.aud?'disabled':'')+'>👥 '+(x.aud?'حدّث تصويت الجمهور':'اسأل الجمهور')+'</button><button class="sm" data-a="ldc" '+(x.life.c?'disabled':'')+'>📞 اتصال بصديق</button></div>';
   h+=(x.sel>=0?bigBtn("ldok","🔒 الإجابة النهائية: "+esc(x.opts[x.sel])):'<p class="muted" style="text-align:center">اضغط على الإجابة اللي اختارها المتسابق</p>')+'<button style="width:100%;margin-top:6px" data-a="ldquit">🏳️ انسحاب بـ '+ar(x.step?LADP[x.step-1]:0)+' نقطة</button>';}
@@ -2748,7 +2783,7 @@ function certImg(ti,cb){var W=1600,H=1130,c=document.createElement("canvas");c.w
   x.font="900 110px "+F;x.fillStyle=col;x.fillText(tname(ti),W/2,y+320);
   x.font="600 42px "+F;x.fillStyle="#4b4256";x.fillText("هذه الشهادة تقديراً لتحقيقه المركز الأول في المسابقة",W/2,y+410);
   x.font="600 34px "+F;x.fillText("متمنّين له دوام التميّز والنجاح",W/2,y+470);
-  x.font="600 32px "+F;x.fillStyle="#6b7280";x.fillText(new Date().toLocaleDateString("ar-SA",{year:"numeric",month:"long",day:"numeric"}),W/2,H-150);
+  x.font="600 32px "+F;x.fillStyle="#6b7280";x.fillText(dualDate(false),W/2,H-150);
   x.font="900 120px "+F;x.fillText("🏆",W/2,H-215);
   try{cb(c.toDataURL("image/png"));}catch(e){cb(null);}}
  if(BR.logo){var im=new Image();im.onload=function(){draw(im);};im.onerror=function(){draw(null);};im.src=BR.logo;}else draw(null);}
@@ -3074,7 +3109,7 @@ function vPlayerSA(){var x=G.sa;if(!x.on||x.phase==="setup")return '<div class="
  if(x.mode==="phones"){var e=x.enc&&x.enc[me];if(!e)h+='<div class="card" style="text-align:center"><p class="muted">⏳ دورك في الطريق…</p></div>';
   else if(!L.saMine||L.saMine.id!==x.id||L.saMine.ct!==e.ct){var prev=L.saMine&&L.saMine.id===x.id?L.saMine.r:null;saMyKey().then(function(k){return saAES(k[0],x.hpk).then(function(key){return saDec(key,e);});}).then(function(o){o.ct=e.ct;if(prev&&prev!==o.r){o.changed=1;L.saPeek=false;}L.saMine=o;render();},function(){L.saMine={err:1,id:x.id};render();});h+='<div class="card" style="text-align:center"><p class="muted">🔐 جاري فك التشفير…</p></div>';}
   else if(L.saMine.err)h+='<div class="card" style="text-align:center"><p>ما قدرت أفتح دورك. اطلب من الراوي «أرسل الأدوار مرة ثانية».</p></div>';
-  else{var R=SAR[L.saMine.r];h+='<div class="card" style="text-align:center">'+(L.saMine.changed?'<p style="font-weight:900;color:var(--c1)">🔄 دورك تبدّل! شوف دورك الجديد</p>':'')+'<p class="muted">دورك السري (لا تورّيه أحد)</p>'+(L.saPeek?'<div class="sarole"><span>'+R[1]+'</span><b>'+R[0]+'</b><small>'+saDesc(L.saMine.r)+'</small>'+(L.saMine.m&&L.saMine.m.length?'<small>'+(L.saMine.r==="j"?'السعلو: ':'معك: ')+L.saMine.m.map(esc).join('، ')+'</small>':'')+'</div><button class="sm" data-a="sapeek">🙈 أخفه</button>':'<button class="g" style="width:100%;padding:16px" data-a="sapeek">👁️ اضغط عشان تشوف دورك</button>')+'</div>';}}
+  else{var R=SAR[L.saMine.r];h+='<div class="card" style="text-align:center">'+(L.saMine.changed?'<p style="font-weight:900;color:var(--ct,var(--c1))">🔄 دورك تبدّل! شوف دورك الجديد</p>':'')+'<p class="muted">دورك السري (لا تورّيه أحد)</p>'+(L.saPeek?'<div class="sarole"><span>'+R[1]+'</span><b>'+R[0]+'</b><small>'+saDesc(L.saMine.r)+'</small>'+(L.saMine.m&&L.saMine.m.length?'<small>'+(L.saMine.r==="j"?'السعلو: ':'معك: ')+L.saMine.m.map(esc).join('، ')+'</small>':'')+'</div><button class="sm" data-a="sapeek">🙈 أخفه</button>':'<button class="g" style="width:100%;padding:16px" data-a="sapeek">👁️ اضغط عشان تشوف دورك</button>')+'</div>';}}
  if(!x.alive[mi])h+='<div class="card" style="text-align:center"><b>💤 خرجت من اللعبة</b><p class="muted">تابع بصمت ولا تعطي تلميحات 🤫</p></div>';
  else if(x.phase==="vote"){var my=L.saV&&L.saV.r===x.vr?L.saV.t:null;h+='<div class="card"><h2>🗳️ صوّت: مين السعلو برأيك؟</h2>'+saPlayerList({act:"savt",sel:my,dis:[mi]})+'</div>';}
  else if(x.phase==="night")h+='<div class="card sabig night" style="text-align:center"><div class="sky">🌙</div><b>غمّض عيونك… واسمع الراوي</b></div>';
@@ -3275,7 +3310,7 @@ var tick=null;
 function focusKey(el){if(!el||!app.contains(el)||!/^(INPUT|TEXTAREA)$/.test(el.tagName))return null;var s=el.tagName.toLowerCase();for(var i=0;i<el.attributes.length;i++){var at=el.attributes[i];if(at.name.indexOf("data-")===0&&at.name!=="data-keep")s+='['+at.name+'="'+String(at.value).replace(/"/g,'\\"')+'"]';}return s===el.tagName.toLowerCase()?null:s;}
 function render(){
  var ae=document.activeElement,fk=focusKey(ae),fv=fk?ae.value:null,s1=null,s2=null;if(fk)try{s1=ae.selectionStart;s2=ae.selectionEnd;}catch(e){}
- syncCol();try{asgCheck();}catch(_){}try{if(L.mode!=="player"&&!L.tv&&G.teams.length&&typeof genKey==="function"&&genKey()!==(G.tmk||"")){tmTouch();setTimeout(commit,0);}}catch(_){}renderInner();
+ syncCol();try{asgCheck();}catch(_){}try{if(L.mode!=="player"&&!L.tv&&G.teams.length&&typeof genKey==="function"&&genKey()!==(G.tmk||"")){tmTouch();setTimeout(commit,0);}}catch(_){}renderInner();try{a11y();}catch(_){}
  if(fk){var ne=app.querySelector(fk);if(ne){if(ae.hasAttribute("data-keep")&&ne.value!==fv)ne.value=fv;try{ne.focus({preventScroll:true});if(s1!=null)ne.setSelectionRange(s1,s2);}catch(e){}}}
  try{ttsWatch();}catch(e){}
  try{studioAfter();}catch(e){}
@@ -3388,7 +3423,7 @@ function bzStrip(){
  if(!ROOM||!G.teams.length)return "";
  var o=bzList();
  if(!G.bz.open)return '<div class="bzstrip"><span>🔔 الجرس مقفل</span><div class="sp"></div><button class="sm g" data-a="bzopen">افتح الجرس</button></div>';
- return '<div class="bzstrip live"><span>🔔 '+(o.length?'أول من ضغط: <b style="color:'+COL[o[0]%8]+'">'+esc(tname(o[0]))+'</b>'+(function(){var f=ORD.list.filter(function(x){return x.team===o[0];})[0],ms=bzMs(f);return ms!=null?' <small class="ms">⚡ '+fmtMs(ms)+'</small>':'';})()+(o.length>1?' ثم '+o.slice(1).map(function(t){return esc(tname(t))}).join('، '):''):'الجرس مفتوح… بانتظار أول ضغطة')+'</span><div class="sp"></div><button class="sm" data-a="bzopen">🔄 جولة جديدة</button><button class="sm" data-a="bzclose">إقفال</button></div>';
+ return '<div class="bzstrip live"><span>🔔 '+(o.length?'أول من ضغط: <b style="color:'+tc(COL[o[0]%8])+'">'+esc(tname(o[0]))+'</b>'+(function(){var f=ORD.list.filter(function(x){return x.team===o[0];})[0],ms=bzMs(f);return ms!=null?' <small class="ms">⚡ '+fmtMs(ms)+'</small>':'';})()+(o.length>1?' ثم '+o.slice(1).map(function(t){return esc(tname(t))}).join('، '):''):'الجرس مفتوح… بانتظار أول ضغطة')+'</span><div class="sp"></div><button class="sm" data-a="bzopen">🔄 جولة جديدة</button><button class="sm" data-a="bzclose">إقفال</button></div>';
 }
 /* ===== خلية الحروف ===== */
 var LAYC={};
@@ -3465,7 +3500,7 @@ function hxSVG(preview){
 function vHX(){
  var x=G.hx;if(!x.on||!x.parts||x.n!==x.parts.length||x.cells.length!==hxLayout(x.n||2).pos.length)return vHXS();
  var cur=x.order[x.pos],h='<div class="top"><button class="sm" data-a="home">🏠</button><button class="sm" data-a="hxset">⚙️ الفرق</button>'+pres()+tmCtl()+'<div class="sp"></div><button class="sm" data-a="hxgo">🔄 لوحة جديدة</button><button class="sm" data-a="finish">🏁 الفائز</button></div><h2>🔤 خلية الحروف</h2>';
- h+='<div class="card" style="padding:10px"><div class="muted" style="text-align:center">الدور على: <b style="color:'+COL[cur%8]+'">'+esc(tname(cur))+'</b></div>'+hxSVG(false)+'<div class="chips" style="justify-content:center">'+x.parts.map(function(t){var c=x.cells.filter(function(v){return v===t;}).length;return '<span class="chip" style="background:'+COL[t%8]+'"><bdi>'+esc(tname(t))+'</bdi>: <b>'+ar(c)+'</b> خلية</span>';}).join('')+'</div><div class="muted" style="text-align:center">كل فريق يربط حدّيه المتقابلين بلونه</div></div>';
+ h+='<div class="card" style="padding:10px"><div class="muted" style="text-align:center">الدور على: <b style="color:'+tc(COL[cur%8])+'">'+esc(tname(cur))+'</b></div>'+hxSVG(false)+'<div class="chips" style="justify-content:center">'+x.parts.map(function(t){var c=x.cells.filter(function(v){return v===t;}).length;return '<span class="chip" style="background:'+COL[t%8]+'"><bdi>'+esc(tname(t))+'</bdi>: <b>'+ar(c)+'</b> خلية</span>';}).join('')+'</div><div class="muted" style="text-align:center">كل فريق يربط حدّيه المتقابلين بلونه</div></div>';
  if(x.over>=0)h+='<div class="win"><span>🏆 فاز بالربط</span><b>'+esc(tname(x.parts[x.over]))+'</b><span>+٥ نقاط</span></div>';
  else if(x.over===-2){var best=-1,bc=-1;x.parts.forEach(function(t){var c=x.cells.filter(function(v){return v===t;}).length;if(c>bc){bc=c;best=t;}});h+='<div class="win"><span>امتلأت اللوحة بدون ربط، الأكثر خلايا</span><b>'+esc(tname(best))+'</b><span>'+ar(bc)+' خلية</span></div>';}
  var b=Q(x.q);
@@ -3518,7 +3553,7 @@ function vSJ(){
  h+=koSjBar()+'<div class="sjteams">'+s.tm.map(function(_,k){return sjTeamCard(k);}).join('')+'</div>';
  if(s.cur){var c=s.board[s.cur[0]][s.cur[1]],b=Q(c.q),cat=s.cats[s.cur[0]],V=sjVal(c),A=sjTeam(s.turn);
   h+='<div class="card sjq" style="text-align:center"><div><span class="chip">'+CATN[cat]+'</span> <span class="chip" style="background:var(--c3)">'+ar(V)+' نقطة</span>'+(c.g?' <span class="chip gold">⭐ سؤال ذهبي ×٢</span>':'')+(c.pit>=0?' <span class="chip" style="background:var(--c1);color:#fff">🕳️ حفرة على '+esc(tname(sjTeam(c.po)))+'</span>':'')+edBtn(c.q)+c.h.map(function(x){var hp=HELPS.filter(function(y){return y[0]===x;})[0];return hp?' <span class="chip">'+hp[1]+' '+hp[2]+'</span>':'';}).join('')+'</div>';
-  h+='<div class="muted" style="margin-top:8px">'+(s.phase==="steal"?'الفرصة الحين لباقي الفرق، أول من يجاوب':'يجاوب: <b style="color:'+COL[A%8]+'">'+esc(tname(A))+'</b>')+'</div>';
+  h+='<div class="muted" style="margin-top:8px">'+(s.phase==="steal"?'الفرصة الحين لباقي الفرق، أول من يجاوب':'يجاوب: <b style="color:'+tc(COL[A%8])+'">'+esc(tname(A))+'</b>')+'</div>';
   h+='<h2 style="font-size:1.5rem;margin:14px 0">'+(b?srcTag(c.q,b)+esc(b[1]):'ما فيه سؤال لهذه الخانة')+'</h2>';
   if(s.phase!=="rev")h+=(sjT()>0?tmHtml():'')+(b?peekBox(esc(b[2])):'');
   else h+='<div class="win" style="margin:10px 0 0"><b style="font-size:1.5rem">'+(b?esc(b[2]):'')+'</b></div>';
@@ -3533,9 +3568,9 @@ function vSJ(){
  if(s.pit>=0){h+='<div class="peekbox" style="text-align:center">🕳️ '+esc(tname(sjTeam(s.pit)))+' فعّل الحفرة على السؤال الجاي'+(n>2?'، على مين؟<div class="chips" style="justify-content:center;margin-top:6px">'+s.tm.map(function(ti,k){return k===s.pit?'':'<button class="sm'+(s.po===k?' g':'')+'" data-a="sjpo" data-v="'+k+'">'+esc(tname(ti))+'</button>';}).join('')+'</div>':'')+'</div>';}
  h+='<div class="sjboard" style="grid-template-columns:repeat('+Math.min(s.cats.length,3)+',1fr)">';
  s.cats.forEach(function(cat,ci){var k=KC[ci%KC.length];h+='<div class="sjcol"><div class="sjhead" style="background:'+k[0]+';color:'+k[1]+'">'+catArt(cat,"hd")+'<span>'+CATN[cat]+'</span></div><div class="sjcells">';
-  [0,3,1,4,2,5].forEach(function(ki){var c=s.board[ci][ki];h+='<button class="sjcell'+(c.d?' done':'')+'" data-a="sjq" data-v="'+(ci*6+ki)+'" '+(c.d?'disabled':'')+'>'+(c.d?(c.w>=0?'<span style="color:'+COL[sjTeam(c.w)%8]+'">●</span>':'—'):ar(c.v))+'</button>';});
+  [0,3,1,4,2,5].forEach(function(ki){var c=s.board[ci][ki];h+='<button class="sjcell'+(c.d?' done':'')+'" data-a="sjq" data-v="'+(ci*6+ki)+'" '+(c.d?'disabled':'')+'>'+(c.d?(c.w>=0?'<span style="color:'+tc(COL[sjTeam(c.w)%8])+'">●</span>':'—'):ar(c.v))+'</button>';});
   h+='</div></div>';});
- return h+'</div><p class="muted" style="text-align:center">الدور على <b style="color:'+COL[sjTeam(s.turn)%8]+'">'+esc(tname(sjTeam(s.turn)))+'</b> يختار سؤال</p><div style="height:80px"></div>';
+ return h+'</div><p class="muted" style="text-align:center">الدور على <b style="color:'+tc(COL[sjTeam(s.turn)%8])+'">'+esc(tname(sjTeam(s.turn)))+'</b> يختار سؤال</p><div style="height:80px"></div>';
 }
 function sjWin(k){var s=G.sj,c=s.board[s.cur[0]][s.cur[1]],V=sjVal(c);qsAdd(c.q,k>=0);if(k<0)fxSet("shake");
  if(k>=0){s.sc[k]+=V;addPts(sjTeam(k),V);if(k===s.turn&&c.pit>=0&&c.po>=0){s.sc[c.po]-=V;addPts(sjTeam(c.po),-V);}c.w=k;}
@@ -3550,7 +3585,7 @@ function vFD(){
  var q=FEUD[f.cur];
  function sel(k){var o='<select data-fd="'+k+'">';G.teams.forEach(function(t,i){o+='<option value="'+i+'"'+(f[k]===i?' selected':'')+'>'+esc(tname(i))+'</option>';});return o+'</select>';}
  var h=topbar()+'<h1>👨‍👩‍👧‍👦 '+BR.feud+'</h1>';
- h+='<div class="card" style="text-align:center"><h2 style="font-size:1.35rem">'+q[0]+'</h2><div class="x">'+(f.strikes?'❌'.repeat(f.strikes):'')+'</div><div class="muted">رصيد الجولة: <b style="color:var(--c1);font-size:1.3rem">'+ar(fdBank())+'</b></div></div>'+bzStrip();
+ h+='<div class="card" style="text-align:center"><h2 style="font-size:1.35rem">'+q[0]+'</h2><div class="x">'+(f.strikes?'❌'.repeat(f.strikes):'')+'</div><div class="muted">رصيد الجولة: <b style="color:var(--ct,var(--c1));font-size:1.3rem">'+ar(fdBank())+'</b></div></div>'+bzStrip();
  q[1].forEach(function(a,i){var o=f.rev[i],peek=!o&&L.presenter;h+='<div class="fdrow'+(o||peek?' open':'')+'"><span class="no">'+ar(i+1)+'</span><span class="a">'+a[0]+(peek?' <small class="peek">مخفي</small>':'')+'</span><span class="p">'+ar(a[1])+'</span>'+(peek?'<button class="sm" style="margin-inline-end:8px" data-a="fdrv" data-v="'+i+'">👁️</button>':'')+(o||peek?'':'<button class="cv" data-a="fdrv" data-v="'+i+'">❓ إجابة رقم '+ar(i+1)+'</button>')+'</div>';});
  h+='<div class="top" style="margin-top:10px"><button data-a="fdx" '+(f.strikes>=3?'disabled':'')+'>❌ خطأ</button><button data-a="fdall">👁️ اكشف الكل</button></div><div class="top" style="justify-content:center;align-items:center"><span class="muted" style="font-size:.85rem">مضاعفة النقاط:</span>';
  [1,2,3].forEach(function(m){h+='<button class="sm'+(f.mult===m?' g':'')+'" data-a="fdm" data-v="'+m+'">×'+ar(m)+'</button>';});
@@ -3565,7 +3600,7 @@ function vMyQ(){
  Object.keys(CATN).forEach(function(k){h+='<option value="'+k+'"'+(f.c===k?' selected':'')+'>'+CATN[k]+'</option>';});
  h+='</select></div><div class="opt"><span class="n">الصعوبة في سين جيم</span><select data-qf="v"><option value="200"'+(f.v==="200"?' selected':'')+'>سهل ٢٠٠</option><option value="400"'+(f.v==="400"?' selected':'')+'>متوسط ٤٠٠</option><option value="600"'+(f.v==="600"?' selected':'')+'>صعب ٦٠٠</option></select></div><input data-qf="q" style="width:100%;margin-bottom:8px" placeholder="السؤال" value="'+esc(f.q)+'"><input data-qf="a" style="width:100%;margin-bottom:8px" placeholder="الجواب" value="'+esc(f.a)+'">';
  h+='<div class="opt"><span class="n">حرف خلية الحروف</span><input data-qf="l" style="width:70px;text-align:center" maxlength="1" placeholder="'+(f.a?esc(nrm(f.a)):'تلقائي')+'" value="'+esc(f.l)+'"></div><label class="muted" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-qf="nohex" '+(f.nohex?'checked':'')+'> لا يصلح لخلية الحروف (جوابه رقم أو جملة)</label>';
- h+=(L.qmsg?'<p style="color:var(--c1);font-weight:800">'+esc(L.qmsg)+'</p>':'')+'<button class="g" style="width:100%;padding:13px;margin-top:10px" data-a="qadd">➕ أضف السؤال</button></div>';
+ h+=(L.qmsg?'<p style="color:var(--ct,var(--c1));font-weight:800">'+esc(L.qmsg)+'</p>':'')+'<button class="g" style="width:100%;padding:13px;margin-top:10px" data-a="qadd">➕ أضف السؤال</button></div>';
  h+='<h2>أسئلتك ('+ar(CUSTOM.length)+')</h2>';
  if(!CUSTOM.length)h+='<p class="muted">ما أضفت أسئلة للحين.</p>';
  CUSTOM.slice().reverse().forEach(function(c){var r=c.row,Lt=qLetter(r);h+='<div class="sc" style="--c:var(--c4)"><span class="n">'+esc(r[1])+'<br><small class="muted">'+esc(r[2])+' · '+CATN[r[0]]+' · '+ar(r[5])+(Lt?' · حرف '+Lt:'')+'</small></span><button class="sm" data-a="qdel" data-k="'+esc(c.doc)+'">🗑️</button></div>';});
@@ -3582,7 +3617,7 @@ function vPlayer(){
  if(L.myTeam<0||L.myTeam>=G.teams.length){h+='<h1 style="text-align:center">'+(G.indiv?'اختر اسمك':'اختر فريقك')+'</h1>'+(L.pname?'<p class="muted" style="text-align:center">أهلاً '+esc(L.pname)+' · <a href="#" data-a="rename">تغيير الاسم</a></p>':'');
   G.teams.forEach(function(t,i){h+='<button class="g pickb" style="width:100%;margin-bottom:10px;padding:16px;font-size:1.2rem;background:'+COL[i%8]+';color:'+inkOn(COL[i%8])+'" data-a="pick" data-v="'+i+'">'+emb(i)+esc(tname(i))+'</button>';});return h;}
  var o=bzList(),meIn=ORD.list.some(function(x){return x.me;}),pos=o.indexOf(L.myTeam);
- h+='<div class="card" style="text-align:center;border-color:'+COL[L.myTeam%8]+'"><div class="muted">'+(G.indiv?'أنت':'فريقك')+'</div>'+emb(L.myTeam,"emb lg")+'<h2 style="color:'+COL[L.myTeam%8]+';font-size:1.6rem;margin:4px 0">'+esc(tname(L.myTeam))+'</h2><button class="sm" data-a="unpick">تغيير الفريق</button></div>';
+ h+='<div class="card" style="text-align:center;border-color:'+COL[L.myTeam%8]+'"><div class="muted">'+(G.indiv?'أنت':'فريقك')+'</div>'+emb(L.myTeam,"emb lg")+'<h2 style="color:'+tc(COL[L.myTeam%8])+';font-size:1.6rem;margin:4px 0">'+esc(tname(L.myTeam))+'</h2><button class="sm" data-a="unpick">تغيير الفريق</button></div>';
  if(G.v==="tf"&&G.tf.on&&G.tf.i>=0&&!G.tf.done)h+=vPlayerTF();
  else if(G.v==="ih"&&G.ih.on)h+=vPlayerIH();
  else if(G.v==="tb"&&G.tb.st==="go")h+=vPlayerTB();
@@ -3635,10 +3670,10 @@ function sorted(){return G.teams.map(function(t,i){return {n:tname(i),s:t.s,i:i}
 function vWin(){
  var l=sortedW();if(!l.length)return vSetup();var top=l[0].s,w=l.filter(function(x){return x.s===top;});
  var rain='<div class="rain">',em=["🎉","✨","🏆","🎈","⭐"];for(var q=0;q<16;q++)rain+='<i style="inset-inline-start:'+(q*6+2)+'%;animation-delay:'+((q%8)*0.45)+'s">'+em[q%5]+'</i>';rain+='</div>';
- var h=rain+'<div class="win"><span>'+(w.length>1?"🤝 تعادل في الصدارة":"🏆 الفريق الفائز")+'</span><b>'+esc(w.map(function(x){return x.n}).join(" و "))+'</b><span>'+ar(top)+' '+(top===1?'نقطة':'نقاط')+' جولات</span></div>';
+ var h=top<=0?'<div class="win"><span>🏁 نهاية السهرة</span><b>ما أحد سجّل نقاط للحين</b><span>العبوا جولة وارجعوا هنا</span></div>':rain+'<div class="win"><span>'+(w.length>1?"🤝 تعادل في الصدارة":"🏆 الفريق الفائز")+'</span><b>'+esc(w.map(function(x){return x.n}).join(" و "))+'</b><span>مجموع نقاط الجولات: '+ar(top)+'</span></div>';
  var r=0,pv=null;
  l.forEach(function(x,k){if(x.s!==pv){r=k+1;pv=x.s;}h+='<div class="sc" style="--c:'+COL[x.i%8]+'"><span class="rk" style="margin:0">'+ar(r)+'</span>'+emb(x.i)+'<span class="n">'+esc(x.n)+'</span><span class="v">'+ar(x.s)+'</span></div>';});
- h+=vStar()+vMoments()+(G.fast?'<div class="card" style="text-align:center">⚡ أسرع جرس الليلة: <b>'+esc(G.fast.n)+'</b> ('+fmtMs(G.fast.ms)+')</div>':'')+vTour()+'<button class="g" style="width:100%;margin-top:10px;padding:13px" data-a="img">🖼️ ملخص السهرة (صورة للواتس)</button>'+(w.length===1?'<button style="width:100%;margin-top:8px;padding:12px" data-a="cert" data-v="'+w[0].i+'">🎓 شهادة الفائز</button>':'');
+ h+=vStar()+vMoments()+(G.fast?'<div class="card" style="text-align:center">⚡ أسرع جرس الليلة: <b>'+esc(G.fast.n)+'</b> ('+fmtMs(G.fast.ms)+')</div>':'')+vTour()+'<button class="g" style="width:100%;margin-top:10px;padding:13px" data-a="img">🖼️ ملخص السهرة (صورة للواتس)</button>'+(w.length===1&&top>0?'<button style="width:100%;margin-top:8px;padding:12px" data-a="cert" data-v="'+w[0].i+'">🎓 شهادة الفائز</button>':'');
  return h+'<div class="top" style="margin-top:12px"><button data-a="back">↩️ رجوع للعب</button><div class="sp"></div>'+(L.confirmNew?'<button class="g" data-a="newgo">تأكيد، ابدأ من جديد</button>':'<button data-a="newask">🔄 لعبة جديدة بنقاط صفر</button>')+'</div>'+(L.saved===true?'<p class="muted" style="text-align:center">✓ انحفظت في السجل</p>':'<button class="g" style="width:100%;margin-top:10px" data-a="hsave">💾 احفظ النتيجة في السجل والدوري</button>'+(L.saved==="err"?'<p class="muted">ما انحفظت، حاول مرة ثانية</p>':''));
 }
 function vPanel(){
@@ -3781,7 +3816,7 @@ app.addEventListener("click",function(e){
  else if(a==="bzg"){if(v>0)psCreditBuzz(t);addPts(t,v);}
  else if(a==="pt"){addPts(t,v);commit();var y=document.getElementById("v"+t);if(y)y.textContent=ar(G.teams[t].s);return;}
  else if(a==="cpt"){var inp=document.getElementById("c"+t),n=Math.abs(parseFloat(inp.value));if(n){addPts(t,v*n);commit();inp.value="";document.getElementById("v"+t).textContent=ar(G.teams[t].s);}return;}
- else if(a==="finish"){fxSet("conf");G.v="win";L.confirmNew=false;L.saved=false;}
+ else if(a==="finish"){try{if(G.teams.length&&roundTop()>0){var _gn=gname(G.game)||"اللعبة";endRound();toast("✅ انضافت نقاط جولة «"+_gn+"» للمجموع");}}catch(_){}fxSet("conf");G.v="win";L.confirmNew=false;L.saved=false;}
  else if(a==="newask"){L.confirmNew=true;ch=false;}
  else if(a==="newgo"){G.teams.forEach(function(y){y.s=0;y.w=0;});G.gs={};G.rounds=[];G.open={};G.by={};G.ps={};resetGames();L.confirmNew=false;G.v=gv();}
  else if(a==="toland"){location.hash="";location.reload();return;}
