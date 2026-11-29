@@ -4055,7 +4055,9 @@ function optTiles(o,c,opt){opt=opt||{};return '<div class="kopts">'+o.map(functi
  return '<'+(opt.btn?'button data-a="'+opt.btn+'" data-v="'+i+'"':'div')+' class="'+cls+'" style="--kc:'+KCL[i]+'"><span class="ksh">'+KSH[i]+'</span><span class="ktx">'+esc(t)+'</span>'+(opt.dist?'<span class="kd">'+ar(opt.dist[i]||0)+'</span>':'')+'</'+(opt.btn?'button':'div')+'>';}).join('')+'</div>';}
 
 /* ---------- الكل ضد الكل ---------- */
-function kaPool(){return allIds().filter(function(id){var r=Q(id);return r&&r[2]&&String(r[2]).length<=34;});}
+/* الألغاز ما تنعرض في الألعاب اللي فيها خيارات */
+function isRiddle(r){return !!r&&(r[0]==="غ"||/^لغز/.test(String(r[1]))||/^ما (الشيء|هو الشيء|الوضع|هو الموضع) (الذي|الوحيد)/.test(String(r[1])));}
+function kaPool(){return allIds().filter(function(id){var r=Q(id);return r&&r[2]&&String(r[2]).length<=34&&!isRiddle(r);});}
 function kaStart(){var k=G.ka,p=preferFresh(kaPool());shuf(p);k.deck=p.slice(0,k.n);k.k=0;k.lb={};k.on=true;k.done=false;kaNext();}
 function kaNext(){var k=G.ka;if(!k.deck.length){k.done=true;k.q=null;k.round="";var lb=kaLB();if(lb[0]){fxSet("conf");momentAdd(lb[0].n+" تصدّر الكل ضد الكل بـ "+ar(lb[0].s)+" نقطة","🎮");}return;}k.q=k.deck.pop();var oc=optsFor(k.q);k.opts=oc.o;k.ci=oc.c;k.k++;k.round="k"+Date.now().toString(36);k.qAt=Date.now()+3000;k.rev=false;k.res=null;markSeen(qkey(k.q));}
 function kaVotes(){return peersAt("ka",G.ka.round).filter(function(p){return typeof p.presence.kc==="number";});}
@@ -4120,7 +4122,7 @@ function vRH(){
 /* ---------- سلّم الخمسة عشر ---------- */
 var LADP=[5,10,20,30,50,75,100,150,200,300,400,500,700,850,1000],LADSAFE=[4,9];
 function ldSafe(step){var s=0;LADSAFE.forEach(function(i){if(step>i)s=LADP[i];});return s;}
-function ldQ(){var x=G.ld,lv=x.step<5?200:x.step<10?400:600,ids=allIds().filter(function(id){var r=Q(id);return qEff(id)===lv&&r&&String(r[2]).length<=34&&!x.used[id];});ids=preferFresh(ids);x.q=ids[Math.floor(Math.random()*ids.length)]||null;if(!x.q)return;x.used[x.q]=1;markSeen(qkey(x.q));var oc=optsFor(x.q);x.opts=oc.o;x.ci=oc.c;x.sel=-1;x.st="q";x.hide=[];x.aud=null;x.call=0;x.round="l"+Date.now().toString(36);}
+function ldQ(){var x=G.ld,lv=x.step<5?200:x.step<10?400:600,ids=allIds().filter(function(id){var r=Q(id);return qEff(id)===lv&&r&&String(r[2]).length<=34&&!isRiddle(r)&&!x.used[id];});ids=preferFresh(ids);x.q=ids[Math.floor(Math.random()*ids.length)]||null;if(!x.q)return;x.used[x.q]=1;markSeen(qkey(x.q));var oc=optsFor(x.q);x.opts=oc.o;x.ci=oc.c;x.sel=-1;x.st="q";x.hide=[];x.aud=null;x.call=0;x.round="l"+Date.now().toString(36);}
 function ldStart(t){var x=G.ld;x.on=true;x.team=t;x.step=0;x.life={h:0,a:0,c:0};x.used={};x.res=0;ldQ();}
 function ldEnd(pts,why){var x=G.ld;x.st="end";x.res=pts;x.why=why;if(pts)addPts(x.team,pts);if(pts>=300){fxSet("conf");momentAdd(tname(x.team)+" وصل في السلّم إلى "+ar(pts)+" نقطة","🪜");}var n=G.indiv?tname(x.team):"";if(n){G.ps=G.ps||{};var r=G.ps[n]||(G.ps[n]={c:0,b:0});r.l=Math.max(r.l||0,pts);}}
 function ldAud(){var d=[0,0,0,0];peersAt("ld",G.ld.round).forEach(function(p){var c=p.presence.lc;if(typeof c==="number"&&c>=0&&c<4)d[c]++;});return d;}
