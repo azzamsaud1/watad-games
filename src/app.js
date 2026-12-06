@@ -1,3 +1,4 @@
+(function(){try{var h=location.hash;if(h.indexOf("#mig=")!==0)return;var d=JSON.parse(decodeURIComponent(h.slice(5)));var n=0;for(var k in d){if(Object.prototype.hasOwnProperty.call(d,k)&&localStorage.getItem(k)===null){localStorage.setItem(k,d[k]);n++;}}history.replaceState(null,"",location.pathname+location.search);if(n)setTimeout(function(){try{toast("✅ نقلنا بياناتك وأسئلتك للرابط الجديد");}catch(_){}},900);}catch(e){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}})();
 
 /*@@DATA@@*/
 function subcat(c,q){
