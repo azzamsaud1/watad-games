@@ -1,0 +1,64 @@
+{
+ "id": "watad",
+ "name": "وتد",
+ "sub": "ألعاب ومسابقات للجلسات، اجمع فرقك وخلّها ناااار",
+ "feud": "وتد فيود",
+ "lock": true,
+ "emoji": "🎨",
+ "kc": [
+  [
+   "#d62828",
+   "#fff"
+  ],
+  [
+   "#ff8a1f",
+   "#17121b"
+  ],
+  [
+   "#fbc52b",
+   "#17121b"
+  ],
+  [
+   "#2cc9d0",
+   "#17121b"
+  ],
+  [
+   "#0f7a99",
+   "#fff"
+  ],
+  [
+   "#3b5bff",
+   "#fff"
+  ],
+  [
+   "#1f9d74",
+   "#17121b"
+  ]
+ ],
+ "col": [
+  "#2a62d0",
+  "#ff8a1f",
+  "#fbc52b",
+  "#1f9d74",
+  "#2cc9d0",
+  "#8a5326",
+  "#1d3466",
+  "#6b8e23"
+ ],
+ "title": "وتد",
+ "sp": "wg_",
+ "hub": "hub2_",
+ "topic": "wgames/v1/",
+ "packCode": "WTD1:",
+ "site": "https://azzamsaud1.github.io/watad-games/",
+ "offFile": "offline.html",
+ "offName": "ألعاب وتد",
+ "allQuran": true,
+ "cache": "watad-games",
+ "packMode": "toggle",
+ "manifest": {
+  "name": "ألعاب وتد",
+  "short_name": "وتد"
+ },
+ "css": ".hero img{background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.55) 60%,transparent);border-radius:50%;padding:8px}\n.bar img{background:radial-gradient(closest-side,rgba(255,255,255,.9),transparent);border-radius:50%}"
+}
