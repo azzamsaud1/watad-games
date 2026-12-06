@@ -1477,6 +1477,15 @@ function certImg(ti,cb){var W=1600,H=1130,c=document.createElement("canvas");c.w
  if(BR.logo){var im=new Image();im.onload=function(){draw(im);};im.onerror=function(){draw(null);};im.src=BR.logo;}else draw(null);}
 
 /* ===== ألعاب القرآن: النص يُجلب من مصدر موثّق، لا يُكتب يدوياً ===== */
+/* نسخة النص المحلية (Tanzil، حفص) تُستخدم إذا تعذّر المصدر الأونلاين: داخل ملف الأوفلاين، أو ملف quran.json بجانب الصفحة */
+var QLOC=null;
+function qLocal(){if(QLOC)return QLOC;QLOC=(window.QURAN_INLINE?Promise.resolve(window.QURAN_INLINE):fetch("quran.json").then(function(r){if(!r.ok)throw new Error("x");return r.json();}))
+ .then(function(d){if(!d||!d.s||d.s.length!==114)throw new Error("bad");return d;});QLOC.catch(function(){setTimeout(function(){QLOC=null;},30000);});return QLOC;}
+var QLX={
+ meta:function(){return qLocal().then(function(d){return d.n.map(function(nm,i){return {n:i+1,name:"سورة "+nm,c:d.s[i].length};});});},
+ surah:function(n){return qLocal().then(function(d){return d.s[n-1].map(function(t,i){return [n,i+1,qClean(n,i+1,t)];});});},
+ juz:function(n){return qLocal().then(function(d){var a=d.j[n-1],b=d.j[n]||[115,1],o=[];for(var s=a[0];s<=Math.min(b[0],114);s++){var vs=d.s[s-1];for(var i=(s===a[0]?a[1]:1);i<=vs.length;i++){if(s===b[0]&&i>=b[1])break;o.push([s,i,qClean(s,i,vs[i-1])]);}}return o;});}
+};
 var QAPI={
  meta:function(){return qFetchJ("https://api.alquran.cloud/v1/surah").then(function(j){return j.data.map(function(s){return {n:s.number,name:s.name,c:s.numberOfAyahs};});})
   .catch(function(){return qFetchJ("https://api.quran.com/api/v4/chapters?language=ar").then(function(j){return j.chapters.map(function(s){return {n:s.id,name:"سورة "+s.name_arabic,c:s.verses_count};});});});},
@@ -1485,6 +1494,7 @@ var QAPI={
  juz:function(n){return qFetchJ("https://api.alquran.cloud/v1/juz/"+n+"/quran-uthmani").then(function(j){return j.data.ayahs.map(function(a){return [a.surah.number,a.numberInSurah,qClean(a.surah.number,a.numberInSurah,a.text)];});})
   .catch(function(){return qFetchJ("https://api.quran.com/api/v4/quran/verses/uthmani?juz_number="+n).then(function(j){return j.verses.map(function(v){var k=v.verse_key.split(":");return [+k[0],+k[1],qClean(+k[0],+k[1],v.text_uthmani)];});});});}
 };
+["meta","surah","juz"].forEach(function(k){var on=QAPI[k];QAPI[k]=function(n){if(window.QURAN_INLINE)return QLX[k](n);return on(n).catch(function(){return QLX[k](n);});};});
 function qFetchJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error("http "+r.status);return r.json();}).then(function(j){if(!j)throw new Error("empty");return j;});}
 function qNorm(s){return String(s||"").replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g,"").replace(/[ٱأإآ]/g,"ا").replace(/ى/g,"ي").replace(/\s+/g," ").trim();}
 function qClean(s,a,t){t=String(t||"").replace(/﻿/g,"").trim();
@@ -1533,7 +1543,7 @@ function qSelCard(){var x=G.qr,s=x.sel||{m:"j",j:[30]},h='<div class="card qsel"
  return h+'</div>';}
 function qAyah(t,cls){return '<div class="ayah '+(cls||'')+'">'+esc(t)+'</div>';}
 function qRef(v){return '<span class="chip">'+esc(qSName(v[0]))+' · آية '+ar(v[1])+'</span>';}
-function qState(list){var k=qSelKey(G.qr.sel);if(QE[k])return '<div class="card" style="text-align:center"><b>⚠️ تعذّر جلب الآيات</b><p class="muted">'+(window.WOFFILE?'نسخة الملف تحتاج إنترنت لألعاب القرآن. في رابط الموقع تشتغل بدون نت بعد أول دخول.':window.WSHIM?'تأكد من اتصال الإنترنت وجرّب مرة ثانية.':'ألعاب القرآن تجيب النص الموثّق من الإنترنت، وتشتغل في رابط GitHub. نسخة Claude ما تسمح بالاتصال الخارجي.')+'</p><button class="g" data-a="qretry">🔄 جرّب مرة ثانية</button></div>';
+function qState(list){var k=qSelKey(G.qr.sel);if(QE[k])return '<div class="card" style="text-align:center"><b>⚠️ تعذّر جلب الآيات</b><p class="muted">'+(window.WOFFILE?'نسخة الملف تحتاج إنترنت لألعاب القرآن. في رابط الموقع تشتغل بدون نت بعد أول دخول.':window.WSHIM?'تأكد من اتصال الإنترنت وجرّب مرة ثانية.':'تأكد من اتصال الإنترنت وجرّب مرة ثانية.')+'</p><button class="g" data-a="qretry">🔄 جرّب مرة ثانية</button></div>';
  if(!list)return '<div class="card" style="text-align:center"><div class="spin"></div><p class="muted">جاري تحميل الآيات من المصدر الموثّق…</p></div>';return "";}
 function vQK(kind){
  var x=G.qr,title={qc:"📖 أكمل الآية",qs:"🕌 من أي سورة؟",qa:"↕️ ما قبلها وما بعدها"}[kind],desc={qc:"تطلع بداية آية، وأول من يكملها صح يكسب. تقدر تكشف كلمة زيادة كمساعدة.",qs:"تطلع آية كاملة، وأول من يعرف سورتها يكسب.",qa:"تطلع آية، والمطلوب قراءة الآية اللي بعدها أو اللي قبلها."}[kind];
@@ -1698,7 +1708,7 @@ var OFFV="o2",OFFP=null;
 function offReady(){try{return localStorage.getItem(BR.sp+"off")===OFFV;}catch(e){return false;}}
 function offlinePrep(){if(!window.WSHIM||offReady()||OFFP||!("serviceWorker" in navigator)||!navigator.onLine||!(location.protocol==="https:"||location.hostname==="127.0.0.1"))return;
  navigator.serviceWorker.ready.then(function(){return new Promise(function(r){if(navigator.serviceWorker.controller)return r();navigator.serviceWorker.addEventListener("controllerchange",function(){r();},{once:true});setTimeout(r,8000);});}).then(function(){
-  var U=["https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js","https://api.alquran.cloud/v1/surah"],i;for(i=1;i<=30;i++)U.push("https://api.alquran.cloud/v1/juz/"+i+"/quran-uthmani");for(i=1;i<=114;i++)U.push("https://api.alquran.cloud/v1/surah/"+i+"/quran-uthmani");
+  var U=["https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js","quran.json"],i;
   OFFP={d:0,n:U.length+1};offUpd();
   var fcss="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap";
   fetch(fcss).then(function(r){return r.text();}).then(function(t){var m=t.match(/url\((https:[^)]+)\)/g)||[];return Promise.all(m.map(function(u){return fetch(u.slice(4,-1)).catch(function(){});}));}).catch(function(){}).then(function(){OFFP.d++;});
@@ -2032,14 +2042,16 @@ function render(){
  try{fxRun();}catch(e){}
  if(G.v==="ka"&&G.ka.q&&Date.now()<G.ka.qAt){setTimeout(vReady,200);clearTimeout(window.KAT);window.KAT=setTimeout(render,G.ka.qAt-Date.now()+80);}
 }
+/* ما نعيد بناء الصفحة إذا ما تغير شي (مثل نبضات حضور اللاعبين كل كم ثانية) */
+var APPH=null;function setApp(h){if(h===APPH&&app.firstChild)return;APPH=h;app.innerHTML=h;}
 function renderInner(){
  app.classList.toggle("tv",!!L.tv);a11yApply();
  if(/demo=1/.test(location.hash)&&!G.teams.length&&!L.demoDone){L.demoDone=true;L.nTeams=2;L.names=["الصقور","النمور"];mk();G.v="home";saveLocal();setTimeout(function(){toast("👋 هذي جلسة تجريبية، اختر أي لعبة وجرّب");},400);}document.documentElement.classList.toggle("tvh",!!L.tv);document.documentElement.setAttribute("data-occ",G.theme||"def");
- if(DAILYP&&window.WSHIM&&WSHIM.room){app.innerHTML=vDailyPlayer();return;}
- if(WATCH&&(!window.WSHIM||WSHIM.room)){app.innerHTML=vWatch();return;}
- if(window.WSHIM&&WSHIM.landing){app.innerHTML=(L.prac?vPrac():vLanding())+(L.inst?vInstallHelp():"");return;}
- if(L.lbz){app.innerHTML=vLB();return;}
- if(L.mode==="player"){app.innerHTML=vPlayer()+(ROOM&&L.myTeam>=0&&G.teams.length?rxBar():"");return;}
+ if(DAILYP&&window.WSHIM&&WSHIM.room){setApp(vDailyPlayer());return;}
+ if(WATCH&&(!window.WSHIM||WSHIM.room)){setApp(vWatch());return;}
+ if(window.WSHIM&&WSHIM.landing){setApp((L.prac?vPrac():vLanding())+(L.inst?vInstallHelp():""));return;}
+ if(L.lbz){setApp(vLB());return;}
+ if(L.mode==="player"){setApp(vPlayer()+(ROOM&&L.myTeam>=0&&G.teams.length?rxBar():""));return;}
  if(L.tv)L.presenter=false;
  var h="",v=G.v;
  if(v==="setup")h=vSetup();else if(v==="home")h=vHome();else if(v==="hub")h=vHub();else if(v==="q")h=vQ();
@@ -2068,7 +2080,7 @@ function renderInner(){
  if(L.progOpen)h+=vProg();
  if(L.inst)h+=vInstallHelp();
  if(L.a11)h+=vA11y();
- app.innerHTML=h;
+ setApp(h);
  soundWatch();
  if(tick){clearInterval(tick);tick=null;}
  if(tActive())tick=setInterval(sjTick,500);
@@ -2095,8 +2107,8 @@ var ind=!!G.indiv,h='<div class="top">'+landBtn()+'<div class="sp"></div>'+schem
 }
 function vHome(){
  var h='<div class="bar">'+(BR.logo?'<img src="'+BR.logo+'" alt="">':icon("pad","ic bari"))+'<b>'+BR.name+'</b>'+syncChip()+'<div class="sp"></div>'+(window.WSHIM&&CANEDIT?'<button class="sm g" data-a="share">🔗 '+esc(WSHIM.room)+'</button>':'')+'<button class="sm" data-a="setup">👥 الأفرقة</button></div>'+hero(BR.sub);
- h+=evtBanner()+'<div class="top">'+landBtn()+pres()+schemeBtn()+'<button class="sm" data-a="tvon">📺 شاشة العرض</button><button class="sm'+(L.snd?' g':'')+'" data-a="snd">'+(L.snd?'🔊 الصوت':'🔇 الصوت')+'</button><button class="sm" data-a="lobby">🖥️ شاشة الانتظار</button><button class="sm g" data-a="prog">🎬 السهرة الجاهزة</button><button class="sm'+(L.more?' g':'')+'" data-a="moremenu">☰ المزيد</button></div>';
- if(L.more)h+='<div class="card moremenu">'+schemeBtn()+'<button class="sm" data-a="hist">📜 السجل</button><button class="sm" data-a="league">🏆 الدوري</button><button class="sm'+(L.tts?' g':'')+'" data-a="ttson" title="الجهاز يقرأ السؤال بصوت">'+(L.tts?'🗣️ القراءة شغّالة':'🗣️ قراءة الأسئلة')+'</button><button class="sm" data-a="lbon">🔔 جرس الطاولة</button><button class="sm" data-a="print">🖨️ بطاقات للطباعة</button><button class="sm" data-a="thpop">🎨 ثيم المناسبة</button><button class="sm'+(studioOn()?' g':'')+'" data-a="studio">🎬 الاستوديو '+(studioOn()?'شغّال':'مقفل')+'</button><button class="sm" data-a="daily">📅 مسابقة اليوم</button><button class="sm" data-a="a11">👓 الوضوح</button><button class="sm" data-a="prac">🎯 تدرّب لحالك</button>'+installBtn()+''+(CANEDIT?'<button class="sm" data-a="myq">📝 أسئلتي'+(CUSTOM.length?' ('+ar(CUSTOM.length)+')':'')+'</button>':'')+(ROOM?'<button class="sm" data-a="toplayer">📱 هذا الجهاز للاعب</button>':'')+'</div>';if(L.more)h+=wpkBox();h+=roundBox(false);
+ h+=evtBanner()+'<div class="top">'+landBtn()+'<button class="sm g" data-a="prog">🎬 السهرة الجاهزة</button><button class="sm" data-a="tvon">📺 شاشة العرض</button><button class="sm'+(L.snd?' g':'')+'" data-a="snd" title="الصوت" aria-label="الصوت">'+(L.snd?'🔊':'🔇')+'</button><button class="sm'+(L.more?' g':'')+'" data-a="moremenu">☰ المزيد</button></div>';
+ if(L.more)h+='<div class="card moremenu">'+schemeBtn()+pres()+'<button class="sm" data-a="lobby">🖥️ شاشة الانتظار</button><button class="sm" data-a="hist">📜 السجل</button><button class="sm" data-a="league">🏆 الدوري</button><button class="sm'+(L.tts?' g':'')+'" data-a="ttson" title="الجهاز يقرأ السؤال بصوت">'+(L.tts?'🗣️ القراءة شغّالة':'🗣️ قراءة الأسئلة')+'</button><button class="sm" data-a="lbon">🔔 جرس الطاولة</button><button class="sm" data-a="print">🖨️ بطاقات للطباعة</button><button class="sm" data-a="thpop">🎨 ثيم المناسبة</button><button class="sm'+(studioOn()?' g':'')+'" data-a="studio">🎬 الاستوديو '+(studioOn()?'شغّال':'مقفل')+'</button><button class="sm" data-a="daily">📅 مسابقة اليوم</button><button class="sm" data-a="a11">👓 الوضوح</button><button class="sm" data-a="prac">🎯 تدرّب لحالك</button>'+installBtn()+''+(CANEDIT?'<button class="sm" data-a="myq">📝 أسئلتي'+(CUSTOM.length?' ('+ar(CUSTOM.length)+')':'')+'</button>':'')+(ROOM?'<button class="sm" data-a="toplayer">📱 هذا الجهاز للاعب</button>':'')+'</div>';if(L.more)h+=wpkBox();h+=roundBox(false);
  if(ROOM&&G.teams.length)h+='<div class="card" style="padding:10px 14px"><b>🔔 الجرس من الجوال</b><div class="muted">اللاعبين يفتحون نفس الرابط من جوالاتهم ويختارون فريقهم. المتصلين الحين: '+ar(players().length)+'</div>'+'<div class="top" style="margin:6px 0 0;flex-wrap:wrap;gap:6px">'+(!G.indiv?'<button class="sm g" data-a="tasgx">👥 حدّد أفرقة اللاعبين</button>':'')+(players().length>=2&&G.teams.length>=2&&!G.indiv?'<button class="sm" data-a="shuf">🔀 وزّع عشوائي بالتساوي</button>':'')+'</div></div>'+tasgSheet();
  h+='<h2>اختر لعبتك</h2><div class="chips">';
  FILTERS.forEach(function(f){h+='<button class="'+(L.filter===f?'on':'')+'" data-a="flt" data-f="'+f+'">'+f+'</button>';});
@@ -2457,7 +2469,7 @@ app.addEventListener("click",function(e){
  else if(a==="flt"){L.filter=el.dataset.f;ch=false;}
  else if(a==="pres"){L.presenter=!L.presenter;ch=false;}
  else if(a==="myq"){L.myq=true;ch=false;}
- else if(a==="mkroom"){var AL="ABCDEFGHJKMNPQRSTUVWXYZ23456789",rc="",kk="";for(var z=0;z<5;z++)rc+=AL.charAt(Math.floor(Math.random()*AL.length));for(z=0;z<14;z++)kk+=AL.charAt(Math.floor(Math.random()*AL.length)).toLowerCase();location.hash="r="+rc+"&k="+kk;location.reload();return;}
+ else if(a==="mkroom"){if(window.WSHIM&&WSHIM.newRoom){WSHIM.newRoom().then(function(hs){location.hash=hs;location.reload();},function(){try{toast("متصفحك ما يدعم الغرف الآمنة، حدّثه وجرّب مرة ثانية");}catch(_){}});return;}var AL="ABCDEFGHJKMNPQRSTUVWXYZ23456789",rc="",kk="";for(var z=0;z<5;z++)rc+=AL.charAt(Math.floor(Math.random()*AL.length));for(z=0;z<14;z++)kk+=AL.charAt(Math.floor(Math.random()*AL.length)).toLowerCase();location.hash="r="+rc+"&k="+kk;location.reload();return;}
  else if(a==="join"){var jc=(document.getElementById("jcode").value||"").toUpperCase().replace(/[^A-Z0-9]/g,"");if(jc.length>=4){location.hash="r="+jc;location.reload();}return;}
  else if(a==="share"){L.share=true;L.copied="";render();return;}
  else if(a==="shx"){L.share=false;L.showHost=false;render();return;}

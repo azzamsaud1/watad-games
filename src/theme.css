@@ -125,3 +125,10 @@ button.sm.g{background:color-mix(in srgb,var(--pri) 20%,var(--glass2));color:var
 h1,.hero h1,.bar b,.win b,.lbwin b,.ready,.ctnum{font-family:"Lalezar","Readex Pro",Tahoma,sans-serif;font-weight:400;letter-spacing:.3px}
 h1{font-size:1.9rem;line-height:1.25}.hero h1{font-size:2.4rem;line-height:1.2}
 h2{font-weight:700}
+/* أزرار عايمة أصغر وما تغطي المحتوى */
+.wrap{padding-bottom:76px}
+.fabs{gap:6px;opacity:.96}
+.fabs button{padding:8px 12px;font-size:.9rem;border-radius:999px;box-shadow:0 10px 26px -8px rgba(0,0,0,.85)}
+.fabs button:not(.g){background:color-mix(in srgb,var(--card) 88%,transparent)}
+.ggrid>.cat small{-webkit-line-clamp:3;min-height:3.9em}
+.top{gap:6px}

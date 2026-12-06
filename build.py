@@ -92,7 +92,7 @@ def build():
     head_extra = os.path.join(BRAND, 'head.html')
     pages = {}
     for name, online in (('index.html', True), ('offline.html', False)):
-        body = 'var BR=%s;\n' % js(BR) + app.replace('/*@@ONLINE@@*/', rd(os.path.join(SRC, 'online.js' if online else 'offline-stub.js')), 1)
+        body = 'var BR=%s;\n' % js(BR) + ('' if online else 'window.QURAN_INLINE=%s;\n' % rd(os.path.join(SRC, 'quran.json')).replace('</', '<\\/')) + app.replace('/*@@ONLINE@@*/', rd(os.path.join(SRC, 'online.js' if online else 'offline-stub.js')), 1)
         meta = ''
         if online:
             meta = (rd(head_extra) if os.path.exists(head_extra) else '') + \
@@ -116,6 +116,7 @@ def build():
                icons=[{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png'}])
     with open(os.path.join(OUT, 'manifest.json'), 'w', encoding='utf-8') as f:
         json.dump(man, f, ensure_ascii=False)
+    shutil.copy(os.path.join(SRC, 'quran.json'), os.path.join(OUT, 'quran.json'))
     icons = os.path.join(BRAND, 'icons')
     if os.path.isdir(icons):
         for fn in os.listdir(icons):
