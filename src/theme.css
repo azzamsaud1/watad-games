@@ -132,3 +132,16 @@ h2{font-weight:700}
 .fabs button:not(.g){background:color-mix(in srgb,var(--card) 88%,transparent)}
 .ggrid>.cat small{-webkit-line-clamp:3;min-height:3.9em}
 .top{gap:6px}
+/* وسم «(سين جيم)» على بطاقات الألعاب */
+.cat .sjtag{font-style:normal;font-size:.75rem;font-weight:700;color:var(--pri);margin-top:-2px}
+/* شريط الفرق المؤقتة */
+.grpbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 12px;margin:0 0 10px;border-radius:14px;border:1px dashed var(--line2);background:var(--glass);font-size:.9rem}
+.grpbar span{flex:1;min-width:180px}.grpbar.on{border-style:solid;border-color:color-mix(in srgb,var(--pri) 55%,transparent)}
+/* اختيار أسئلة الباقة */
+.wq{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:start;margin-bottom:6px;padding:10px 12px;font-weight:500}
+.wq b{display:block;font-weight:700}.wq small{color:var(--muted)}.wq.off{opacity:.5}
+.card.wpk.on{border-color:color-mix(in srgb,var(--pri) 60%,transparent);box-shadow:0 0 24px -10px var(--pri)}
+.sarev{margin-top:8px}.sarev summary{cursor:pointer;font-weight:700}.sarev button{margin:6px 4px 0 0}
+/* خلية الحروف بشكل اللوحة التقليدية */
+.hx2{width:100%;max-width:560px;display:block;margin:6px auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.55))}
+.hx2 .hxcell{cursor:pointer}.hx2 .hxcell:hover polygon{filter:brightness(.95)}
