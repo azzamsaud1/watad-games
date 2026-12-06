@@ -3711,7 +3711,7 @@ function vBankEdit(){
  return h;
 }
 
-function schemeGet(){try{return localStorage.getItem("wg_scheme")||"auto";}catch(e){return "auto";}}
+function schemeGet(){try{return localStorage.getItem("wg_scheme")||"dark";}catch(e){return "dark";}}
 function schemeApply(){var s=schemeGet(),r=document.documentElement;if(s==="auto"){if(r.getAttribute("data-wgs")){r.removeAttribute("data-theme");r.removeAttribute("data-wgs");}}else{r.setAttribute("data-theme",s);r.setAttribute("data-wgs","1");}}
 function schemeBtn(){var s=schemeGet();return '<button class="sm" data-a="scheme" title="الوضع الليلي أو النهاري">'+(s==="light"?"☀️ نهاري":"🌙 ليلي")+'</button>';}
 schemeApply();
